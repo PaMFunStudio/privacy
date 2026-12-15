@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Smokgotchi</title>
+    <style>
+    body {
+        font-family: sans-serif;
+        line-height: 1.6;
+        background-color: #d4af37;
+        color: #1a1a1a;
+        margin: 0;
+        padding: 20px;
+    }
+    .container {
+        max-width: 800px;
+        margin: 0 auto;
+        background: #b8860b;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        color: white;
+    }
+    h1 { color: #fff; text-align: center; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+    h2 { color: #1a1a1a; border-bottom: 2px solid white; padding-bottom: 5px; }
+    a { color: #fff; font-weight: bold; }
+
+    .lang-switch {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    button {
+        background: transparent;
+        color: white;
+        border: 2px solid #ffffff;
+        padding: 10px 20px;
+        cursor: pointer;
+        border-radius: 5px;
+        margin: 0 5px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+    button:hover {
+        background: white;
+        color: #b8860b;
+    }
+    .content-section { display: none; }
+    .active { display: block; }
+    footer { text-align: center; margin-top: 30px; font-size: 0.8em; color: rgba(255,255,255,0.7); }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="lang-switch">
+        <button onclick="showLang('pl')">Polski 🇵🇱</button>
+        <button onclick="showLang('en')">English 🇬🇧</button>
+    </div>
+
+    <div id="pl" class="content-section active">
+        <h1>Polityka Prywatności</h1>
+        <p><strong>Gra:</strong> Smokgotchi</p>
+        <p><strong>Twórca (Administrator):</strong> PaMFun Studio</p>
+        <p><strong>Data aktualizacji:</strong> 15.12.2026</p>
+
+        <h2>1. Informacje ogólne</h2>
+        <p>Niniejsza polityka prywatności określa zasady przetwarzania danych w grze mobilnej <strong>Smokgotchi</strong>, stworzonej i wydanej przez <strong>PaMFun Studio</strong>. Korzystając z aplikacji, akceptujesz zasady opisane poniżej.</p>
+
+        <h2>2. Dane zapisywane lokalnie na urządzeniu</h2>
+        <p>Gra nie wymaga zakładania konta i nie przesyła postępów rozgrywki na serwery twórcy. Wszystkie postępy i ustawienia zapisywane są wyłącznie lokalnie w pamięci urządzenia (<code>LocalStorage</code> oraz natywna pamięć preferencji aplikacji <code>SharedPreferences</code>). Dane te obejmują:</p>
+        <ul>
+            <li>Imię wybrane dla smoka oraz jego statystyki (zdrowie, głód, szczęście, czystość, energia, poziom, doświadczenie, dni życia, mutacje żywiołu i postęp Trybu Epickiego).</li>
+            <li>Waluty w grze (Smocze Kryształy, Kryształy bez Skazy, Żetony Waleczności).</li>
+            <li>Kolekcję kart zwykłych i kart Bossów, Runy Mistrzowskie, ekwipunek i zestawy Zbrojowni (Walka/Farma), Starożytne Relikty, skórki, tła i rozbudowę Jaskini, artefakty (m.in. Smoczy Strażnik, Auto-Sen, Auto-Walka, Magiczny Sygnet), postępy na Arenie i u Bossów Świata, umiejętności, biegłości rozwoju oraz osiągnięcia.</li>
+            <li>Postępy zleceń (dziennych, tygodniowych, miesięcznych), serię logowań (Nagroda Dzienna i Wytrwałość), cooldowny aktywności, historię ostatnich zdarzeń oraz lokalne znaczniki integralności zapisu.</li>
+            <li>Preferencje użytkownika: język aplikacji, ustawienia Trybu Eco, głośność muzyki i efektów SFX, zapamiętaną pozycję odtwarzania muzyki w tle, ustawienia wibracji (haptyki) oraz preferencje powiadomień.</li>
+        </ul>
+
+        <h2>3. Kopia zapasowa konta (pliki .sav)</h2>
+        <p>Aplikacja umożliwia ręczne utworzenie i wczytanie zaszyfrowanej kopii zapasowej postępów w formacie <code>.sav</code> w celu przeniesienia smoka na inne urządzenie:</p>
+        <ul>
+            <li>Na wyraźne polecenie użytkownika plik <code>.sav</code> zapisywany jest lokalnie w folderze <strong>Pobrane (Downloads)</strong> urządzenia.</li>
+            <li>Wczytanie pliku odbywa się wyłącznie po ręcznym wskazaniu pliku przez użytkownika.</li>
+            <li>Twórca gry nie ma dostępu do plików kopii zapasowej ani nie przesyła ich na żadne serwery zewnętrzne.</li>
+        </ul>
+
+        <h2>4. Powiadomienia lokalne i uprawnienia urządzenia</h2>
+        <p>Aplikacja korzysta z lokalnych powiadomień, alarmów i funkcji systemowych urządzenia wyłącznie w celach związanych z rozgrywką:</p>
+        <ul>
+            <li><strong>Powiadomienia lokalne i alarmy:</strong> informowanie o krytycznym spadku zdrowia smoka (50% i 25% HP), końcu służby Smoczego Strażnika, końcu zamrożenia, ukończeniu wypraw, treningów i 100% regeneracji we śnie, zapełnieniu Kopalni Geod, gotowości Portalu Mocy, rozpoczęciu Zjawisk/Pogody oraz wieczornym przypomnieniu o serii logowań (20:30). Wszystkie powiadomienia są planowane <strong>wyłącznie lokalnie na urządzeniu</strong> i nie służą do celów marketingowych.</li>
+            <li><strong>Kontrola powiadomień:</strong> każdą kategorię powiadomień oraz <strong>Ciszę nocną (23:00–07:00)</strong> możesz w każdej chwili włączyć lub wyłączyć w grze (<em>Info → Tryb Eco</em>) albo w ustawieniach systemowych Androida.</li>
+            <li><strong>Dźwięk i wibracje (haptyka):</strong> odtwarzanie lokalnego sygnału alarmu oraz krótkich impulsów wibracyjnych (z poszanowaniem ustawień wyciszenia i przełącznika wibracji w Trybie Eco).</li>
+            <li><strong>Automatyczna data i godzina oraz stan sieci:</strong> aplikacja sprawdza lokalnie, czy na urządzeniu włączona jest automatyczna data i godzina (wyłącznie w celu weryfikacji nagród dziennych, zjawisk i blokady czasowej kopii <code>.sav</code>) oraz sprawdza dostępność połączenia z internetem na potrzeby Sklepu i reklam. Informacje te nie są wysyłane do twórcy.</li>
+        </ul>
+
+        <h2>5. Mikropłatności (In-App Purchases)</h2>
+        <p>Aplikacja oferuje opcjonalne zakupy wewnątrz aplikacji (np. pakiety kryształów, natychmiastowe wskrzeszenie):</p>
+        <ul>
+            <li>Wszystkie płatności są przetwarzane wyłącznie przez <strong>Google Play Billing</strong>.</li>
+            <li>PaMFun Studio <strong>nie zbiera, nie przetwarza ani nie przechowuje</strong> danych finansowych ani danych kart płatniczych.</li>
+            <li>Informacje o zrealizowanym zakupie są wykorzystywane wyłącznie do prawidłowego przyznania zakupionych przedmiotów cyfrowych (a lokalny identyfikator realizacji zapobiega duplikatom).</li>
+        </ul>
+
+        <h2>6. Reklamy i usługi zewnętrzne</h2>
+        <p>Gra oferuje dobrowolne reklamy wideo z nagrodą dostarczane przez <strong>Google AdMob</strong> w zamian za walutę w grze:</p>
+        <ul>
+            <li>Google oraz jego partnerzy reklamowi mogą przetwarzać m.in. identyfikator reklamowy urządzenia, adres IP oraz dane techniczne/diagnostyczne w celu wyświetlania, personalizacji i pomiaru skuteczności reklam.</li>
+            <li>Zasady przetwarzania danych przez Google opisane są w Polityce prywatności Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a> oraz na stronie <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>.</li>
+            <li>Możesz zarządzać personalizacją reklam, zresetować identyfikator reklamowy lub ograniczyć śledzenie reklamowe w ustawieniach prywatności urządzenia z systemem Android (oraz zgodnie ze zgodami w ramach EOG/Wielkiej Brytanii).</li>
+        </ul>
+
+        <h2>7. Prywatność dzieci</h2>
+        <p>Twórca gry nie zbiera świadomie żadnych danych osobowych dzieci. Postępy rozgrywki są zapisywane wyłącznie lokalnie na urządzeniu użytkownika.</p>
+
+        <h2>8. Twoje prawa i usuwanie danych</h2>
+        <p>Masz pełną kontrolę nad danymi zapisanymi na swoim urządzeniu. Ponieważ twórca nie przechowuje Twoich danych rozgrywki na własnych serwerach, możesz je usunąć w dowolnym momencie poprzez:</p>
+        <ul>
+            <li>Użycie przycisku <strong>„Zacznij Nową Grę”</strong> na ekranie końca gry.</li>
+            <li>Wyczyszczenie danych aplikacji w ustawieniach systemowych Androida.</li>
+            <li>Odinstalowanie aplikacji z urządzenia.</li>
+            <li>Ręczne usunięcie wcześniej wyeksportowanych plików kopii zapasowej (<code>.sav</code>) z folderu <strong>Pobrane (Downloads)</strong>, jeśli takie tworzyłeś (odinstalowanie aplikacji nie usuwa plików zapisanych w folderze Pobrane).</li>
+        </ul>
+
+        <h2>9. Zmiany w Polityce Prywatności</h2>
+        <p>Polityka prywatności może być okresowo aktualizowana wraz z rozwojem gry. Aktualna wersja jest zawsze oznaczona datą na górze dokumentu.</p>
+
+        <h2>10. Kontakt</h2>
+        <p>W razie pytań dotyczących prywatności, działania gry lub zakupów skontaktuj się z <strong>PaMFun Studio</strong> pod adresem e-mail: <strong>wargohdenhan@gmail.com</strong></p>
+    </div>
+
+    <div id="en" class="content-section">
+        <h1>Privacy Policy</h1>
+        <p><strong>Game:</strong> Smokgotchi</p>
+        <p><strong>Developer (Data Controller):</strong> PaMFun Studio</p>
+        <p><strong>Last updated:</strong> 2026-12-15</p>
+
+        <h2>1. General Information</h2>
+        <p>This Privacy Policy explains how data is handled in the mobile game <strong>Smokgotchi</strong>, developed and published by <strong>PaMFun Studio</strong>. By using the app, you agree to the terms described below.</p>
+
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>The game does not require account registration and does not transmit gameplay progress to the developer's servers. All progress and preferences are stored strictly locally on your device (in <code>LocalStorage</code> and native Android app preferences <code>SharedPreferences</code>). This data includes:</p>
+        <ul>
+            <li>Your chosen dragon name and stats (health, hunger, happiness, purity, energy, level, XP, days lived, elemental mutations, and Epic Mode progress).</li>
+            <li>In-game currencies (Dragon Crystals, Flawless Crystals, Valor Tokens).</li>
+            <li>Collection of regular and World Boss cards, Mastery Runes, Dragon Armory gear and presets (Combat/Farm), Ancient Relics, skins, backgrounds and Lair upgrades, artifacts (such as Dragon Guardian, Auto-Sleep, Auto-Combat, Magic Ring), Arena and World Boss progress, skills, progress masteries, and achievements.</li>
+            <li>Quest progress (daily, weekly, monthly), login streaks (Daily Rewards and Unbroken Streak), activity cooldowns, recent event history, and local save-integrity markers.</li>
+            <li>User preferences: language selection, Eco Mode visual settings, Music and SFX volume, saved background music playback position, vibration (haptics) settings, and notification preferences.</li>
+        </ul>
+
+        <h2>3. Account Backup Files (.sav)</h2>
+        <p>The app allows you to manually export and restore an encrypted <code>.sav</code> backup file to transfer your dragon to another device:</p>
+        <ul>
+            <li>Only upon your explicit action, the <code>.sav</code> file is saved locally to your device's <strong>Downloads</strong> folder.</li>
+            <li>Importing a backup occurs only when you manually select a file.</li>
+            <li>The developer has no access to your backup files and never uploads them to external servers.</li>
+        </ul>
+
+        <h2>4. Local Notifications and Device Permissions</h2>
+        <p>The app uses local notifications, alarms, and device features solely for gameplay functionality:</p>
+        <ul>
+            <li><strong>Local notifications &amp; alarms:</strong> alerting you to critical health drops (50% and 25% HP), Dragon Guardian shift end, Freeze thaw, completion of Expeditions, Training, and 100% sleep recovery, a full Geode Mine, Power Portal readiness, Cosmic/Weather phenomenon starts, and an evening Daily Streak reminder (20:30). All notifications are scheduled <strong>strictly locally on your device</strong> and are never used for marketing.</li>
+            <li><strong>Notification controls:</strong> you can toggle each notification category and <strong>Quiet Hours (23:00–07:00)</strong> at any time inside the game (<em>Info → Eco Mode</em>) or in your Android system settings.</li>
+            <li><strong>Audio &amp; vibrations (haptics):</strong> playing local alert sounds and short tactile feedback pulses (respecting your in-game mute and haptics toggles in Eco Mode).</li>
+            <li><strong>Automatic date/time &amp; network status:</strong> the app locally checks whether Android's Automatic date &amp; time setting is enabled (solely to validate daily rewards, events, and <code>.sav</code> backup cooldowns) and checks network connectivity for the Shop and rewarded ads. None of this information is transmitted to the developer.</li>
+        </ul>
+
+        <h2>5. In-App Purchases</h2>
+        <p>The app offers optional in-app purchases (e.g., crystal packs, instant revival):</p>
+        <ul>
+            <li>All payments are processed exclusively by <strong>Google Play Billing</strong>.</li>
+            <li>PaMFun Studio <strong>does not collect, process, or store</strong> any financial or payment card details.</li>
+            <li>Purchase confirmation data is used solely to verify and grant the purchased digital items (and a local fulfillment record prevents duplicate grants).</li>
+        </ul>
+
+        <h2>6. Advertising and Third-Party Services</h2>
+        <p>The game offers optional rewarded video ads provided by <strong>Google AdMob</strong> in exchange for in-game currency:</p>
+        <ul>
+            <li>Google and its advertising partners may process data such as the device advertising ID, IP address, and technical/diagnostic information to serve, personalize, and measure ads.</li>
+            <li>Google's data practices are governed by Google's Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>.</li>
+            <li>You can manage ad personalization, reset your advertising ID, or limit ad tracking in your Android device's privacy settings (and via consent options in the EEA/UK).</li>
+        </ul>
+
+        <h2>7. Children's Privacy</h2>
+        <p>The developer does not knowingly collect personal information from children. All gameplay progress is stored exclusively locally on the user's device.</p>
+
+        <h2>8. Your Rights and Data Deletion</h2>
+        <p>You have full control over the data stored on your device. Because the developer does not store your gameplay data on external servers, you can delete it at any time by:</p>
+        <ul>
+            <li>Using the <strong>"Play New Game"</strong> button on the game over screen.</li>
+            <li>Clearing the app's data in your Android system settings.</li>
+            <li>Uninstalling the app from your device.</li>
+            <li>Manually deleting any <code>.sav</code> backup files you exported to your <strong>Downloads</strong> folder (uninstalling the app does not delete files saved in Downloads).</li>
+        </ul>
+
+        <h2>9. Changes to This Privacy Policy</h2>
+        <p>This Privacy Policy may be updated periodically as the game evolves. The latest version is always indicated by the date at the top of this page.</p>
+
+        <h2>10. Contact</h2>
+        <p>If you have any questions regarding privacy, gameplay, or purchases, please contact <strong>PaMFun Studio</strong> at: <strong>wargohdenhan@gmail.com</strong></p>
+    </div>
+
+    <footer>
+        &copy; 2026 PaMFun Studio - Smokgotchi
+    </footer>
+</div>
+
+<script>
+    function showLang(lang) {
+        document.querySelectorAll('.content-section').forEach(section => {
+            section.classList.remove('active');
+        });
+        document.getElementById(lang).classList.add('active');
+        document.documentElement.lang = lang;
+    }
+</script>
+
+</body>
+</html>
