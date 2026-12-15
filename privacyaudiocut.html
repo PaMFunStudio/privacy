@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090b10">
+    <title>Privacy Policy – PaMAudioCut Pro</title>
+    <style>
+        :root {
+            --bg-deep: #07090d;
+            --bg-panel: #131823;
+            --bg-recessed: #0a0d13;
+            --accent: #00b4ff;
+            --accent-bright: #67e8ff;
+            --accent-glow: rgba(0, 180, 255, 0.35);
+            --text-main: #e2e8f0;
+            --text-muted: #94a3b8;
+            --border-subtle: rgba(255, 255, 255, 0.08);
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            color: var(--text-main);
+            background-color: var(--bg-deep);
+            background-image:
+                radial-gradient(ellipse 80% 45% at 50% -10%, rgba(0, 180, 255, 0.14), transparent 65%),
+                linear-gradient(180deg, #0c1018 0%, #07090d 100%);
+            margin: 0;
+            padding: 20px 14px 40px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: linear-gradient(180deg, #161b26 0%, #10141d 100%);
+            padding: 28px 24px;
+            border-radius: 24px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--border-subtle);
+        }
+
+        .top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 22px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .brand {
+            font-size: 16px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            background: linear-gradient(95deg, #ffffff 15%, var(--accent-bright) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            background: var(--bg-recessed);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 4px;
+            box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.75);
+        }
+
+        .lang-switch button {
+            background: transparent;
+            color: var(--text-muted);
+            border: 1px solid transparent;
+            padding: 8px 16px;
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 13px;
+            transition: all 0.2s ease;
+        }
+
+        .lang-switch button.active-btn {
+            background: linear-gradient(180deg, #38c9ff 0%, #0284c7 100%);
+            color: #05111c;
+            border-color: rgba(186, 230, 253, 0.5);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 4px 14px var(--accent-glow);
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            background: linear-gradient(95deg, #ffffff 15%, var(--accent-bright) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .meta-box {
+            background: var(--bg-recessed);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 12px 16px;
+            margin-bottom: 22px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .meta-box p { margin: 4px 0; }
+
+        h2 {
+            color: var(--accent-bright);
+            border-bottom: 1px solid rgba(0, 180, 255, 0.2);
+            padding-bottom: 6px;
+            margin-top: 26px;
+            margin-bottom: 12px;
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+
+        p, li {
+            font-size: 14.5px;
+            color: #cbd5e1;
+        }
+
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        strong { color: #ffffff; }
+
+        a {
+            color: var(--accent-bright);
+            text-decoration: none;
+            border-bottom: 1px dotted rgba(103, 232, 255, 0.5);
+        }
+
+        a:hover {
+            color: #ffffff;
+            border-bottom-color: #ffffff;
+        }
+
+        .content-section { display: none; }
+        .content-section.active { display: block; }
+
+        footer {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 12.5px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top-bar">
+        <div class="brand">PaMAudioCut Pro</div>
+        <div class="lang-switch" role="group" aria-label="Language selector">
+            <button type="button" id="btn-pl" class="active-btn" onclick="showLang('pl')">Polski 🇵🇱</button>
+            <button type="button" id="btn-en" onclick="showLang('en')">English 🇬🇧</button>
+        </div>
+    </div>
+
+    <!-- POLSKI -->
+    <div id="pl" class="content-section active">
+        <h1>Polityka Prywatności</h1>
+        <div class="meta-box">
+            <p><strong>Aplikacja:</strong> PaMAudioCut Pro</p>
+            <p><strong>Deweloper:</strong> PaMFun Studio</p>
+            <p><strong>Data ostatniej aktualizacji:</strong> 16.12.2026</p>
+        </div>
+
+        <h2>1. Informacje ogólne</h2>
+        <p>Niniejsza Polityka Prywatności wyjaśnia, jakie dane są przetwarzane podczas korzystania z aplikacji mobilnej <strong>PaMAudioCut Pro</strong> udostępnianej przez <strong>PaMFun Studio</strong>. Aplikacja nie wymaga zakładania konta ani podawania danych osobowych, takich jak imię, nazwisko czy adres e-mail.</p>
+
+        <h2>2. Przetwarzanie plików audio i wideo</h2>
+        <p>Aplikacja umożliwia wybór plików audio oraz wideo (m.in. MP3, WAV, MP4, MOV) wskazanych bezpośrednio przez użytkownika za pomocą systemowego selektora plików. Wszystkie operacje — przycinanie, łączenie ścieżek, ekstrakcja dźwięku z wideo, zmiana tempa, efekt Reverse, regulacja głośności, Fade In/Out, zmiana kanałów (Stereo/Mono) oraz kodowanie do MP3 — odbywają się <strong>wyłącznie lokalnie na urządzeniu użytkownika</strong>.</p>
+        <ul>
+            <li>Twoje pliki audio i wideo nie są przesyłane na serwery dewelopera ani udostępniane podmiotom trzecim.</li>
+            <li>W trakcie edycji aplikacja tworzy pliki robocze w lokalnej pamięci podręcznej (Cache) oraz w pamięci aplikacji, które są automatycznie usuwane po zakończeniu lub przy kolejnych operacjach.</li>
+            <li>Gotowe pliki MP3 są zapisywane lokalnie w folderze <strong>Dokumenty (Documents)</strong> na urządzeniu użytkownika.</li>
+        </ul>
+
+        <h2>3. Ustawienia zapisywane lokalnie</h2>
+        <p>Aby zachować wygodę pracy między sesjami, aplikacja przechowuje wyłącznie w lokalnej pamięci urządzenia (<code>localStorage</code>) następujące preferencje:</p>
+        <ul>
+            <li>wybrany tryb pracy (pojedyncza ścieżka / łączenie),</li>
+            <li>ustawienia techniczne eksportu (bitrate MP3, tryb Stereo/Mono, efekt Fade In/Out, poziom głośności),</li>
+            <li>wybrany język interfejsu (PL/EN) oraz informację o wyświetleniu komunikatu powitalnego.</li>
+        </ul>
+        <p>Dane te nie opuszczają urządzenia i można je w dowolnym momencie usunąć poprzez wyczyszczenie danych aplikacji w ustawieniach telefonu lub odinstalowanie aplikacji.</p>
+
+        <h2>4. Reklamy (Google AdMob) i podmioty trzecie</h2>
+        <p>Aplikacja korzysta z usługi reklamowej <strong>Google AdMob</strong> dostarczanej przez Google LLC w celu wyświetlania banerów reklamowych. W ramach działania SDK AdMob firma Google oraz jej partnerzy reklamowi mogą gromadzić i przetwarzać dane techniczne z urządzenia, w szczególności:</p>
+        <ul>
+            <li>identyfikatory reklamowe urządzenia (np. Android Advertising ID – AAID lub IDFA na iOS),</li>
+            <li>adres IP (wykorzystywany m.in. do określenia przybliżonej lokalizacji w celu dopasowania reklam i zgodności z przepisami),</li>
+            <li>podstawowe informacje o urządzeniu oraz interakcje z reklamami i dane diagnostyczne (np. wyświetlenia reklam, wykrywanie nadużyć).</li>
+        </ul>
+        <p>Na wybranych platformach (np. iOS – App Tracking Transparency) oraz dla użytkowników z Europejskiego Obszaru Gospodarczego (EOG) i Wielkiej Brytanii aplikacja może wyświetlać zapytanie o zgodę na śledzenie lub personalizację reklam. Możesz w każdej chwili zmienić lub zresetować ustawienia reklam w opcjach prywatności swojego systemu operacyjnego.</p>
+        <p>Szczegółowe zasady przetwarzania danych przez Google dostępne są pod adresami:<br>
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności Google</a> |
+            <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Jak Google wykorzystuje dane w reklamach</a>
+        </p>
+
+        <h2>5. Prywatność dzieci</h2>
+        <p>Aplikacja PaMAudioCut Pro nie jest skierowana do dzieci poniżej 13. roku życia (lub niższego/wyższego wieku wymaganego przez lokalne przepisy, np. 16 lat w wybranych krajach UE). Deweloper nie gromadzi świadomie żadnych danych osobowych dzieci. Jeśli uważasz, że dziecko przekazało dane za pośrednictwem usług zewnętrznych, skontaktuj się z nami.</p>
+
+        <h2>6. Twoje prawa i usuwanie danych</h2>
+        <p>Deweloper nie prowadzi własnych baz danych użytkowników ani nie przechowuje Twoich nagrań na serwerach. Wszelkie lokalne ustawienia aplikacji usuniesz, czyszcząc dane aplikacji lub ją odinstalowując, a wyeksportowane pliki MP3 możesz usunąć w dowolnym menedżerze plików. W sprawach dotyczących danych przetwarzanych przez sieć reklamową Google możesz skorzystać z ustawień konta Google oraz ustawień prywatności urządzenia.</p>
+
+        <h2>7. Zmiany Polityki Prywatności</h2>
+        <p>Polityka może być okresowo aktualizowana w przypadku dodania nowych funkcji lub zmian w przepisach. Aktualna wersja jest publikowana pod tym adresem wraz ze zmienioną datą aktualizacji.</p>
+
+        <h2>8. Kontakt</h2>
+        <p>W sprawach związanych z prywatnością i działaniem aplikacji skontaktuj się z nami:<br>
+        <strong>PaMFun Studio</strong> – <a href="mailto:wargohdenhan@gmail.com">wargohdenhan@gmail.com</a></p>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="en" class="content-section">
+        <h1>Privacy Policy</h1>
+        <div class="meta-box">
+            <p><strong>Application:</strong> PaMAudioCut Pro</p>
+            <p><strong>Developer:</strong> PaMFun Studio</p>
+            <p><strong>Last updated:</strong> 2026-12-16</p>
+        </div>
+
+        <h2>1. General Information</h2>
+        <p>This Privacy Policy explains how information is handled when you use the <strong>PaMAudioCut Pro</strong> mobile application provided by <strong>PaMFun Studio</strong>. The app does not require creating an account or providing personal details such as your name or email address.</p>
+
+        <h2>2. Local Audio & Video Processing</h2>
+        <p>The app allows you to select audio and video files (including MP3, WAV, MP4, MOV) directly via your device's system file picker. All processing operations—trimming, merging tracks, extracting audio from video, speed adjustment, reverse effect, volume boost, Fade In/Out, channel conversion (Stereo/Mono), and MP3 encoding—are performed <strong>strictly locally on your device</strong>.</p>
+        <ul>
+            <li>Your audio and video files are not uploaded to developer servers or shared with third parties.</li>
+            <li>During editing, the app creates temporary working files in local cache and app storage, which are automatically cleaned up after processing or during subsequent operations.</li>
+            <li>Final exported MP3 files are saved locally to the <strong>Documents</strong> folder on your device.</li>
+        </ul>
+
+        <h2>3. Locally Stored Settings</h2>
+        <p>To keep your workflow consistent between sessions, the app stores the following preferences locally on your device (<code>localStorage</code>) only:</p>
+        <ul>
+            <li>selected working mode (Single Track / Merge),</li>
+            <li>technical export preferences (MP3 bitrate, Stereo/Mono channel mode, Fade In/Out toggle, volume level),</li>
+            <li>selected interface language (PL/EN) and welcome screen dismissal state.</li>
+        </ul>
+        <p>These preferences stay on your device and can be removed at any time by clearing the app's storage in your system settings or uninstalling the app.</p>
+
+        <h2>4. Advertising (Google AdMob) & Third-Party Services</h2>
+        <p>The app uses <strong>Google AdMob</strong>, an advertising service provided by Google LLC, to display banner ads. As part of the AdMob SDK functionality, Google and its advertising partners may collect and process technical information from your device, such as:</p>
+        <ul>
+            <li>device advertising identifiers (e.g., Android Advertising ID – AAID, or IDFA on iOS),</li>
+            <li>IP address (which may be used to estimate approximate location for ad delivery and compliance),</li>
+            <li>basic device information, ad interaction events, and diagnostic/fraud-prevention data.</li>
+        </ul>
+        <p>Where required (e.g., App Tracking Transparency on iOS, or consent dialogs for users in the EEA and UK), you may be asked to choose your ad tracking or personalization preferences. You can adjust or reset your advertising settings at any time in your operating system's privacy settings.</p>
+        <p>You can review Google's data practices here:<br>
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> |
+            <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google Uses Data in Advertising</a>
+        </p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>PaMAudioCut Pro is not directed to children under the age of 13 (or the equivalent minimum age in your jurisdiction, such as 16 in certain EEA countries). The developer does not knowingly collect personal information from children. If you believe a child has provided personal data through third-party services, please contact us.</p>
+
+        <h2>6. Your Rights & Data Deletion</h2>
+        <p>The developer does not operate user databases or store your media files on external servers. You can delete all locally stored preferences by clearing the app data or uninstalling the app, and remove exported MP3 files via any file manager. For data handled by Google AdMob, you may manage your preferences through your Google Account and device privacy settings.</p>
+
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect app improvements or legal changes. The updated version will be posted on this page with a revised "Last updated" date.</p>
+
+        <h2>8. Contact</h2>
+        <p>If you have any questions regarding this Privacy Policy, please contact us at:<br>
+        <strong>PaMFun Studio</strong> – <a href="mailto:wargohdenhan@gmail.com">wargohdenhan@gmail.com</a></p>
+    </div>
+
+    <footer>
+        &copy; 2026 PaMAudioCut Pro &bull; PaMFun Studio
+    </footer>
+</div>
+
+<script>
+    function showLang(lang) {
+        document.querySelectorAll('.content-section').forEach(section => {
+            section.classList.remove('active');
+        });
+        document.getElementById(lang).classList.add('active');
+        document.documentElement.lang = lang;
+
+        document.getElementById('btn-pl').classList.toggle('active-btn', lang === 'pl');
+        document.getElementById('btn-en').classList.toggle('active-btn', lang === 'en');
+    }
+</script>
+
+</body>
+</html>
