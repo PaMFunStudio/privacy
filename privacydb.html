@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090b10">
+    <title>Privacy Policy – Dialog Bridge</title>
+    <style>
+        :root {
+            --bg-deep: #07090d;
+            --bg-panel: #131823;
+            --bg-recessed: #0a0d13;
+            --accent: #14b8a6;
+            --accent-bright: #5eead4;
+            --accent-glow: rgba(20, 184, 166, 0.35);
+            --text-main: #e2e8f0;
+            --text-muted: #94a3b8;
+            --border-subtle: rgba(255, 255, 255, 0.08);
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            color: var(--text-main);
+            background-color: var(--bg-deep);
+            background-image:
+                radial-gradient(ellipse 80% 45% at 50% -10%, rgba(20, 184, 166, 0.16), transparent 65%),
+                linear-gradient(180deg, #0c1018 0%, #07090d 100%);
+            margin: 0;
+            padding: 20px 14px 40px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: linear-gradient(180deg, #161b26 0%, #10141d 100%);
+            padding: 28px 24px;
+            border-radius: 24px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--border-subtle);
+        }
+
+        .top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 22px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .brand {
+            font-size: 16px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            background: linear-gradient(95deg, #ffffff 15%, var(--accent-bright) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            background: var(--bg-recessed);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 4px;
+            box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.75);
+        }
+
+        .lang-switch button {
+            background: transparent;
+            color: var(--text-muted);
+            border: 1px solid transparent;
+            padding: 8px 16px;
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 13px;
+            transition: all 0.2s ease;
+        }
+
+        .lang-switch button.active-btn {
+            background: linear-gradient(180deg, #2dd4bf 0%, #0d9488 100%);
+            color: #041f1c;
+            border-color: rgba(153, 246, 228, 0.5);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 4px 14px var(--accent-glow);
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            background: linear-gradient(95deg, #ffffff 15%, var(--accent-bright) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .meta-box {
+            background: var(--bg-recessed);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 12px 16px;
+            margin-bottom: 22px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .meta-box p { margin: 4px 0; }
+
+        .notice-box {
+            background: rgba(20, 184, 166, 0.08);
+            border: 1px solid rgba(94, 234, 212, 0.22);
+            border-left: 4px solid var(--accent);
+            border-radius: 12px;
+            padding: 12px 16px;
+            margin: 16px 0;
+            font-size: 14px;
+            color: #cbd5e1;
+        }
+
+        h2 {
+            color: var(--accent-bright);
+            border-bottom: 1px solid rgba(20, 184, 166, 0.22);
+            padding-bottom: 6px;
+            margin-top: 26px;
+            margin-bottom: 12px;
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+
+        p, li {
+            font-size: 14.5px;
+            color: #cbd5e1;
+        }
+
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        strong { color: #ffffff; }
+
+        code {
+            background: rgba(255, 255, 255, 0.07);
+            padding: 2px 6px;
+            border-radius: 6px;
+            font-size: 13px;
+            color: var(--accent-bright);
+        }
+
+        a {
+            color: var(--accent-bright);
+            text-decoration: none;
+            border-bottom: 1px dotted rgba(94, 234, 212, 0.5);
+        }
+
+        a:hover {
+            color: #ffffff;
+            border-bottom-color: #ffffff;
+        }
+
+        .content-section { display: none; }
+        .content-section.active { display: block; }
+
+        footer {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 12.5px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 16px;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 16px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top-bar">
+        <div class="brand">Dialog Bridge</div>
+        <div class="lang-switch" role="group" aria-label="Language selector">
+            <button type="button" id="btn-pl" class="active-btn" onclick="showLang('pl')">Polski 🇵🇱</button>
+            <button type="button" id="btn-en" onclick="showLang('en')">English 🇬🇧</button>
+        </div>
+    </div>
+
+    <!-- POLSKI -->
+    <div id="pl" class="content-section active">
+        <h1>Polityka Prywatności</h1>
+        <div class="meta-box">
+            <p><strong>Aplikacja:</strong> Dialog Bridge</p>
+            <p><strong>Deweloper:</strong> PaMFun Studio</p>
+            <p><strong>Data ostatniej aktualizacji:</strong> 16.12.2026</p>
+        </div>
+
+        <h2>1. Informacje ogólne</h2>
+        <p>Niniejsza Polityka Prywatności wyjaśnia, jakie dane są przetwarzane podczas korzystania z aplikacji mobilnej i webowej <strong>Dialog Bridge</strong> udostępnianej przez <strong>PaMFun Studio</strong>. Aplikacja umożliwia prowadzenie rozmów z tłumaczeniem w czasie rzeczywistym w pokojach publicznych, tymczasowych rozmowach prywatnych (DM) oraz w skrzynce odbiorczej.</p>
+
+        <h2>2. Jakie dane przetwarzamy i przechowujemy</h2>
+        <p>Aplikacja nie wymaga podawania adresu e-mail, numeru telefonu ani prawdziwego imienia i nazwiska, aby rozpocząć czat. W celu działania funkcji komunikatora oraz automatycznego tłumaczenia przetwarzane są jednak następujące dane:</p>
+        <ul>
+            <li><strong>Losowy identyfikator użytkownika:</strong> Wygenerowany identyfikator (np. <code>ID_123456</code>) zapisywany lokalnie w pamięci urządzenia (<code>localStorage</code>), umożliwiający rozpoznawanie Twoich wiadomości, skrzynki odbiorczej i aktywnych pokoi.</li>
+            <li><strong>Ustawienia profilu zapisywane lokalnie:</strong> Wybrany nick, wybrany gotowy awatar, preferowany język tłumaczenia, motyw graficzny, lista otwartych pokoi oraz lista wyciszonych użytkowników.</li>
+            <li><strong>Opcjonalna rezerwacja nicku:</strong> Jeśli zdecydujesz się zabezpieczyć swój nick, w bazie <strong>Firebase Realtime Database</strong> zapisujemy nick, wybrane hasło oraz pytanie i odpowiedź pomocniczą do odzyskiwania hasła. <em>Nie używaj hasła stosowanego w innych serwisach.</em></li>
+            <li><strong>Wiadomości czatu, skrzynki odbiorczej i zdjęcia:</strong> Treści wiadomości wysyłanych w pokojach, tymczasowych rozmowach DM i prywatnej skrzynce — w tym skompresowane zdjęcia dobrowolnie wybrane przez użytkownika — są przesyłane i przechowywane na serwerach <strong>Firebase Realtime Database</strong> (region UE, <code>europe-west1</code>), aby pozostali uczestnicy rozmowy mogli je odebrać.</li>
+            <li><strong>Status online i pisania:</strong> Informacja o obecności w pokoju, wybranym języku, identyfikatorze awatara oraz statusie „pisze...” jest tymczasowo synchronizowana na czas aktywności w pokoju.</li>
+        </ul>
+
+        <div class="notice-box">
+            <strong>Uwaga o pokojach publicznych:</strong> Wiadomości i zdjęcia wysyłane w pokojach publicznych lub współdzielonych są widoczne dla innych osób obecnych w danym pokoju. Nie udostępniaj na czacie wrażliwych danych osobowych (takich jak adres, numer telefonu czy dane finansowe).
+        </div>
+
+        <h2>3. Uprawnienia urządzenia i przesyłanie zdjęć</h2>
+        <p>Aplikacja nie wymaga dostępu do Twoich kontaktów, lokalizacji GPS, mikrofonu ani plików w tle. Wybór zdjęcia z galerii uruchamiany jest wyłącznie po naciśnięciu przez Ciebie przycisku aparatu:</p>
+        <ul>
+            <li>Wybrany obraz jest najpierw zmniejszany i silnie kompresowany lokalnie na urządzeniu, a następnie wysyłany do bazy <strong>Firebase Realtime Database</strong>, aby mogli go zobaczyć uczestnicy bieżącego pokoju.</li>
+        </ul>
+
+        <h2>4. Usługi podmiotów trzecich</h2>
+        <p>Aby zapewnić działanie czatu w czasie rzeczywistym, tłumaczeń, reklam oraz płatności w aplikacji, <strong>Dialog Bridge</strong> korzysta z poniższych usług zewnętrznych:</p>
+        <ul>
+            <li><strong>Google Firebase (Realtime Database):</strong> Przechowywanie wiadomości czatu, skompresowanych zdjęć, skrzynki odbiorczej, statusu obecności oraz opcjonalnych rezerwacji nicków.<br>
+                <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności Firebase</a>
+            </li>
+            <li><strong>MyMemory Translation API (Translated):</strong> Tekst wiadomości z czatu i skrzynki jest przekazywany na serwery MyMemory wyłącznie w celu przetłumaczenia go na język wybrany przez odbiorcę.<br>
+                <a href="https://mymemory.translated.net/doc/tos.php" target="_blank" rel="noopener noreferrer">Warunki i prywatność MyMemory</a>
+            </li>
+            <li><strong>Google AdMob:</strong> Wyświetlanie banerów reklamowych w darmowej wersji aplikacji. SDK AdMob może gromadzić identyfikatory reklamowe urządzenia (np. AAID), adres IP (m.in. w celu przybliżonej lokalizacji i zgodności z przepisami) oraz dane o interakcjach z reklamami.<br>
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności Google</a> |
+                <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Jak Google wykorzystuje dane w reklamach</a>
+            </li>
+            <li><strong>Google Play Billing:</strong> Obsługa opcjonalnego, jednorazowego zakupu funkcji „Remove Ads” (usunięcie reklam). <strong>PaMFun Studio</strong> nie ma dostępu do danych Twojej karty płatniczej.<br>
+                <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice" target="_blank" rel="noopener noreferrer">Informacje o prywatności Google Payments</a>
+            </li>
+            <li><strong>Zasoby zewnętrzne (Google Fonts i Mixkit):</strong> Pobieranie czcionek oraz dźwięków powiadomień z zewnętrznych serwerów CDN wiąże się z przekazaniem standardowych danych technicznych żądania (np. adresu IP).</li>
+        </ul>
+
+        <h2>5. Prywatność dzieci</h2>
+        <p>Aplikacja <strong>Dialog Bridge</strong> nie jest skierowana do dzieci poniżej 13. roku życia (lub innego minimalnego wieku wymaganego przez lokalne przepisy, np. 16 lat w wybranych krajach EOG). <strong>PaMFun Studio</strong> nie gromadzi świadomie danych osobowych dzieci. Jeśli uważasz, że dziecko przekazało dane za pośrednictwem aplikacji, skontaktuj się z nami w celu ich usunięcia.</p>
+
+        <h2>6. Twoje prawa, kontrola i usuwanie danych</h2>
+        <ul>
+            <li><strong>Kontrola w aplikacji:</strong> Możesz edytować i usuwać własne wiadomości na czacie, usuwać wiadomości w swojej skrzynce, zamykać tymczasowe pokoje DM (co usuwa historię danego pokoju DM) oraz wyciszać wybranych użytkowników.</li>
+            <li><strong>Usunięcie konta (nicku) i danych:</strong> W każdej chwili możesz zażądać usunięcia zarezerwowanego nicku, skrzynki odbiorczej lub powiązanych danych, pisząc na adres <a href="mailto:wargohdenhan@gmail.com">wargohdenhan@gmail.com</a> (podaj swój nick, abyśmy mogli zlokalizować wpis). Wnioski realizujemy w ciągu <strong>7 dni</strong>.</li>
+            <li><strong>Dane lokalne i reklamy:</strong> Wyczyszczenie danych aplikacji lub jej odinstalowanie usuwa wszystkie ustawienia lokalne z telefonu. Ustawienia personalizacji reklam możesz w każdej chwili zmienić w opcjach prywatności urządzenia (<em>Ustawienia &gt; Google &gt; Reklamy</em>).</li>
+        </ul>
+
+        <h2>7. Zmiany Polityki Prywatności</h2>
+        <p>Polityka może być okresowo aktualizowana w przypadku wprowadzenia nowych funkcji lub zmian prawnych. Aktualna wersja jest zawsze publikowana pod tym adresem wraz ze zmienioną datą aktualizacji.</p>
+
+        <h2>8. Kontakt</h2>
+        <p>W sprawach związanych z prywatnością, zgłoszeniami naruszeń lub usunięciem danych skontaktuj się z nami:<br>
+        <strong>PaMFun Studio</strong> – <a href="mailto:wargohdenhan@gmail.com">wargohdenhan@gmail.com</a></p>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="en" class="content-section">
+        <h1>Privacy Policy</h1>
+        <div class="meta-box">
+            <p><strong>Application:</strong> Dialog Bridge</p>
+            <p><strong>Developer:</strong> PaMFun Studio</p>
+            <p><strong>Last updated:</strong> 2026-12-16</p>
+        </div>
+
+        <h2>1. General Information</h2>
+        <p>This Privacy Policy explains how information is handled when you use the <strong>Dialog Bridge</strong> mobile and web application provided by <strong>PaMFun Studio</strong>. The app enables real-time translated conversations across public rooms, temporary direct messages (DMs), and private mailboxes.</p>
+
+        <h2>2. Data We Process and Store</h2>
+        <p>The app does not require an email address, phone number, or real name to start chatting. However, to deliver real-time messaging and automatic translation, the app processes the following data:</p>
+        <ul>
+            <li><strong>Generated User ID:</strong> A randomly generated identifier (e.g., <code>ID_123456</code>) stored locally on your device (<code>localStorage</code>) to recognize your messages, mailbox, and active rooms.</li>
+            <li><strong>Locally Stored Profile Preferences:</strong> Your chosen nickname, selected built-in avatar, preferred translation language, visual theme, active rooms list, and list of muted users.</li>
+            <li><strong>Optional Nickname Reservation:</strong> If you choose to protect your nickname, we store the nickname, your chosen password, and a security recovery question and answer in <strong>Firebase Realtime Database</strong>. <em>Please do not reuse passwords from other services.</em></li>
+            <li><strong>Chat Messages, Mailbox Messages &amp; Images:</strong> Messages sent in chat rooms, temporary DMs, and private mailboxes—including compressed images you voluntarily choose to share—are transmitted to and stored on <strong>Firebase Realtime Database</strong> servers (EU region, <code>europe-west1</code>) so other participants can receive them.</li>
+            <li><strong>Presence &amp; Typing Status:</strong> Your online presence, chosen language, avatar ID, and typing status are temporarily synced while you are active in a room.</li>
+        </ul>
+
+        <div class="notice-box">
+            <strong>Public Rooms Notice:</strong> Messages and images posted in public or shared chat rooms are visible to other participants in that room. Do not share sensitive personal details (such as your home address, phone number, or financial information) in chat rooms.
+        </div>
+
+        <h2>3. Device Permissions &amp; Photo Uploads</h2>
+        <p>The app does not request access to your contacts, GPS location, microphone, or background files. Access to your device's photo picker is triggered only when you tap the camera button to share an image:</p>
+        <ul>
+            <li>The selected image is resized and heavily compressed locally on your device before being uploaded to <strong>Firebase Realtime Database</strong> so participants in the current room can view it.</li>
+        </ul>
+
+        <h2>4. Third-Party Services</h2>
+        <p>To provide real-time messaging, automatic translation, advertising, and in-app purchases, <strong>Dialog Bridge</strong> integrates the following third-party services:</p>
+        <ul>
+            <li><strong>Google Firebase (Realtime Database):</strong> Stores chat messages, compressed images, private mailboxes, online presence, and optional nickname reservations.<br>
+                <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>
+            </li>
+            <li><strong>MyMemory Translation API (Translated):</strong> Chat and mailbox message text is sent to MyMemory servers solely to translate it into the recipient's selected language.<br>
+                <a href="https://mymemory.translated.net/doc/tos.php" target="_blank" rel="noopener noreferrer">MyMemory Terms &amp; Privacy</a>
+            </li>
+            <li><strong>Google AdMob:</strong> Displays banner ads in the free version of the app. The AdMob SDK may collect device advertising identifiers (e.g., AAID), IP address (used for approximate location and compliance), and ad interaction/diagnostic data.<br>
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> |
+                <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google Uses Data in Advertising</a>
+            </li>
+            <li><strong>Google Play Billing:</strong> Processes the optional one-time "Remove Ads" purchase. <strong>PaMFun Studio</strong> does not collect or have access to your payment card details.<br>
+                <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice" target="_blank" rel="noopener noreferrer">Google Payments Privacy Notice</a>
+            </li>
+            <li><strong>External Assets (Google Fonts &amp; Mixkit):</strong> Loading typography and notification audio files from external CDNs involves standard technical request data (such as IP address).</li>
+        </ul>
+
+        <h2>5. Children's Privacy</h2>
+        <p><strong>Dialog Bridge</strong> is not directed to children under the age of 13 (or the equivalent minimum age in your jurisdiction, such as 16 in certain EEA countries). <strong>PaMFun Studio</strong> does not knowingly collect personal data from children. If you believe a child has submitted personal data through the app, please contact us so we can remove it.</p>
+
+        <h2>6. Your Rights, Control &amp; Data Deletion</h2>
+        <ul>
+            <li><strong>In-App Controls:</strong> You can edit or delete your own chat messages, delete messages in your mailbox, close temporary DM rooms (which removes their room history), and mute other users directly within the app.</li>
+            <li><strong>Account (Nickname) &amp; Data Deletion Requests:</strong> You may request deletion of your reserved nickname, mailbox, or associated data at any time by emailing <a href="mailto:wargohdenhan@gmail.com">wargohdenhan@gmail.com</a> (please include your nickname so we can locate the record). Requests are processed within <strong>7 days</strong>.</li>
+            <li><strong>Local Data &amp; Ad Settings:</strong> Clearing app storage or uninstalling the app deletes all locally stored preferences from your device. You can manage or opt out of personalized ads at any time in your Android privacy settings (<em>Settings &gt; Google &gt; Ads</em>).</li>
+        </ul>
+
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect app improvements or legal changes. The updated version will always be published on this page with a revised "Last updated" date.</p>
+
+        <h2>8. Contact</h2>
+        <p>If you have questions about this Privacy Policy, want to report abuse, or wish to request data deletion, please contact us at:<br>
+        <strong>PaMFun Studio</strong> – <a href="mailto:wargohdenhan@gmail.com">wargohdenhan@gmail.com</a></p>
+    </div>
+
+    <footer>
+        &copy; 2026 Dialog Bridge &bull; PaMFun Studio
+    </footer>
+</div>
+
+<script>
+    function showLang(lang) {
+        document.querySelectorAll('.content-section').forEach(section => {
+            section.classList.remove('active');
+        });
+        document.getElementById(lang).classList.add('active');
+        document.documentElement.lang = lang;
+
+        document.getElementById('btn-pl').classList.toggle('active-btn', lang === 'pl');
+        document.getElementById('btn-en').classList.toggle('active-btn', lang === 'en');
+    }
+</script>
+
+</body>
+</html>
