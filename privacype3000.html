@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080a0d">
+    <title>Privacy Policy – PhotoEdytor3000</title>
+    <style>
+        :root {
+            --bg-deep: #06080b;
+            --bg-recessed: #090c11;
+            --primary: #00e0be;
+            --primary-bright: #5fffe6;
+            --primary-glow: rgba(0, 224, 190, 0.34);
+            --text-main: #e2e8f0;
+            --text-muted: #94a3b8;
+            --border-subtle: rgba(255, 255, 255, 0.08);
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            color: var(--text-main);
+            background-color: var(--bg-deep);
+            background-image:
+                radial-gradient(ellipse 80% 45% at 50% -10%, rgba(0, 224, 190, 0.14), transparent 65%),
+                linear-gradient(180deg, #0d1118 0%, #06080b 100%);
+            margin: 0;
+            padding: 20px 14px 40px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: linear-gradient(180deg, #151b24 0%, #0f131b 100%);
+            padding: 28px 24px;
+            border-radius: 24px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--border-subtle);
+        }
+
+        .top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 22px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .brand {
+            font-size: 16px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            background: linear-gradient(95deg, #ffffff 15%, var(--primary-bright) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            background: var(--bg-recessed);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 4px;
+            box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.75);
+        }
+
+        .lang-switch button {
+            background: transparent;
+            color: var(--text-muted);
+            border: 1px solid transparent;
+            padding: 8px 16px;
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 13px;
+            transition: all 0.2s ease;
+        }
+
+        .lang-switch button.active-btn {
+            background: linear-gradient(180deg, #1ef2d1 0%, #00a88e 100%);
+            color: #031915;
+            border-color: rgba(180, 255, 242, 0.55);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 4px 14px var(--primary-glow);
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            background: linear-gradient(95deg, #ffffff 15%, var(--primary-bright) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .meta-box {
+            background: var(--bg-recessed);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 12px 16px;
+            margin-bottom: 22px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .meta-box p { margin: 4px 0; }
+
+        h2 {
+            color: var(--primary-bright);
+            border-bottom: 1px solid rgba(0, 224, 190, 0.22);
+            padding-bottom: 6px;
+            margin-top: 26px;
+            margin-bottom: 12px;
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+
+        p, li {
+            font-size: 14.5px;
+            color: #cbd5e1;
+        }
+
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        strong { color: #ffffff; }
+
+        a {
+            color: var(--primary-bright);
+            text-decoration: none;
+            border-bottom: 1px dotted rgba(95, 255, 230, 0.5);
+        }
+
+        a:hover {
+            color: #ffffff;
+            border-bottom-color: #ffffff;
+        }
+
+        code {
+            background: rgba(255, 255, 255, 0.06);
+            padding: 1px 5px;
+            border-radius: 5px;
+            font-size: 13px;
+            color: var(--primary-bright);
+        }
+
+        .content-section { display: none; }
+        .content-section.active { display: block; }
+
+        footer {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 12.5px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top-bar">
+        <div class="brand">PhotoEdytor3000</div>
+        <div class="lang-switch" role="group" aria-label="Language selector">
+            <button type="button" id="btn-pl" class="active-btn" onclick="showLang('pl')">Polski 🇵🇱</button>
+            <button type="button" id="btn-en" onclick="showLang('en')">English 🇬🇧</button>
+        </div>
+    </div>
+
+    <!-- POLSKI -->
+    <div id="pl" class="content-section active">
+        <h1>Polityka Prywatności</h1>
+        <div class="meta-box">
+            <p><strong>Aplikacja:</strong> PhotoEdytor3000</p>
+            <p><strong>Deweloper:</strong> PaMFun Studio</p>
+            <p><strong>Data ostatniej aktualizacji:</strong> 16.12.2026</p>
+        </div>
+
+        <h2>1. Informacje ogólne</h2>
+        <p>Niniejsza Polityka Prywatności wyjaśnia zasady przetwarzania danych w aplikacji mobilnej <strong>PhotoEdytor3000</strong> udostępnianej przez <strong>PaMFun Studio</strong>. Korzystanie z aplikacji nie wymaga zakładania konta ani podawania danych osobowych, takich jak imię, nazwisko czy adres e-mail.</p>
+
+        <h2>2. Przetwarzanie zdjęć i uprawnienia pamięci</h2>
+        <p>Aplikacja uzyskuje dostęp wyłącznie do obrazów wybranych bezpośrednio przez użytkownika (w tym plików JPG, PNG oraz HEIC/HEIF). Wszystkie operacje — kadrowanie, obrót, odbicie lustrzane, konwersja HEIC/HEIF, skalowanie (upscaling) oraz zmiana kompresji JPG — odbywają się <strong>wyłącznie lokalnie na urządzeniu użytkownika</strong>.</p>
+        <ul>
+            <li>Twoje zdjęcia nie są przesyłane na serwery dewelopera ani udostępniane podmiotom trzecim.</li>
+            <li>Gotowe pliki JPG zapisywane są lokalnie w pamięci urządzenia (w katalogu <code>Documents</code> / Dokumenty).</li>
+            <li>Dostęp do selektora plików i pamięci urządzenia jest wykorzystywany wyłącznie do wczytania wybranego obrazu i zapisu pliku wynikowego.</li>
+        </ul>
+
+        <h2>3. Ustawienia zapisywane lokalnie</h2>
+        <p>Aplikacja zapisuje w lokalnej pamięci urządzenia (<code>localStorage</code>) wyłącznie podstawowe informacje techniczne:</p>
+        <ul>
+            <li>status wykupionej opcji wyłączenia reklam („Bez reklam” / No Ads),</li>
+            <li>wybrany język interfejsu (PL/EN).</li>
+        </ul>
+        <p>Dane te pozostają wyłącznie na urządzeniu i można je usunąć poprzez wyczyszczenie danych aplikacji w ustawieniach telefonu lub jej odinstalowanie.</p>
+
+        <h2>4. Usługi podmiotów trzecich (Reklamy, Płatności i Zasoby sieciowe)</h2>
+        <p>Choć deweloper nie zbiera Twoich zdjęć ani danych osobowych, aplikacja korzysta z zewnętrznych usług technicznych:</p>
+        <ul>
+            <li><strong>Google AdMob (reklamy):</strong> wyświetla banery oraz reklamy pełnoekranowe (interstitial) u użytkowników, którzy nie wykupili opcji „Bez reklam”. W ramach działania SDK AdMob firma Google i jej partnerzy reklamowi mogą przetwarzać m.in. identyfikatory reklamowe (np. Android Advertising ID – AAID), adres IP (wykorzystywany m.in. do przybliżonej lokalizacji), podstawowe dane o urządzeniu oraz informacje o wyświetleniach, interakcjach z reklamami i diagnostyce. Ustawieniami prywatności reklam można zarządzać w opcjach systemu operacyjnego oraz w oknie zgód (dla użytkowników z EOG i Wielkiej Brytanii).</li>
+            <li><strong>Google Play Billing (zakupy w aplikacji):</strong> obsługuje dobrowolny jednorazowy zakup opcji „Bez reklam” (<code>no_ads</code>) oraz jej przywracanie na tym samym koncie Google Play. Płatność jest w całości realizowana przez Google Play — deweloper nie otrzymuje danych kart płatniczych ani danych rozliczeniowych, a jedynie techniczne potwierdzenie uprawnienia do wyłączenia reklam.</li>
+            <li><strong>Zewnętrzne biblioteki interfejsu (CDN):</strong> część skryptów technicznych edytora (obsługa kadrowania i konwersji HEIC) może być pobierana przy uruchomieniu z publicznych sieci dostarczania treści (Cloudflare cdnjs / jsDelivr), co wiąże się z przekazaniem standardowych danych technicznych połączenia sieciowego (takich jak adres IP i nagłówki HTTP) wymaganych do pobrania pliku.</li>
+        </ul>
+        <p>Zasady przetwarzania danych przez Google są dostępne pod adresami:<br>
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności Google</a> |
+            <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Jak Google wykorzystuje dane w reklamach</a>
+        </p>
+
+        <h2>5. Prywatność dzieci</h2>
+        <p>Aplikacja PhotoEdytor3000 nie jest skierowana do dzieci poniżej 13. roku życia (lub innego minimalnego wieku wymaganego przez lokalne przepisy, np. 16 lat w wybranych krajach UE). Deweloper nie gromadzi świadomie danych osobowych dzieci. Jeśli uważasz, że dziecko przekazało dane za pośrednictwem usług zewnętrznych, skontaktuj się z nami.</p>
+
+        <h2>6. Twoje prawa i usuwanie danych</h2>
+        <p>Deweloper nie prowadzi baz danych użytkowników ani nie przechowuje Twoich zdjęć na serwerach. Lokalne ustawienia usuniesz, czyszcząc dane aplikacji lub ją odinstalowując, a zapisane zdjęcia JPG usuniesz w menedżerze plików lub galerii. W zakresie danych przetwarzanych przez Google (AdMob / Google Play) możesz skorzystać z ustawień konta Google oraz ustawień prywatności urządzenia.</p>
+
+        <h2>7. Zmiany Polityki Prywatności</h2>
+        <p>Polityka może być okresowo aktualizowana w związku z rozwojem aplikacji lub zmianami przepisów. Aktualna wersja jest publikowana pod tym adresem wraz ze zmienioną datą aktualizacji.</p>
+
+        <h2>8. Kontakt</h2>
+        <p>W sprawach dotyczących prywatności i działania aplikacji prosimy o kontakt:<br>
+        <strong>PaMFun Studio</strong> – <a href="mailto:wargohdenhan@gmail.com">wargohdenhan@gmail.com</a></p>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="en" class="content-section">
+        <h1>Privacy Policy</h1>
+        <div class="meta-box">
+            <p><strong>Application:</strong> PhotoEdytor3000</p>
+            <p><strong>Developer:</strong> PaMFun Studio</p>
+            <p><strong>Last updated:</strong> 2026-12-16</p>
+        </div>
+
+        <h2>1. General Information</h2>
+        <p>This Privacy Policy explains how information is handled when you use the <strong>PhotoEdytor3000</strong> mobile application provided by <strong>PaMFun Studio</strong>. The app does not require creating an account or providing personal details such as your name or email address.</p>
+
+        <h2>2. Local Photo Processing & Storage Access</h2>
+        <p>The app accesses only the images explicitly selected by you (including JPG, PNG, and HEIC/HEIF files). All editing operations—cropping, rotating, mirroring, HEIC/HEIF conversion, upscaling, and JPG quality adjustment—are performed <strong>strictly locally on your device</strong>.</p>
+        <ul>
+            <li>Your photos are not uploaded to developer servers or shared with third parties.</li>
+            <li>Exported JPG files are saved locally to your device storage (in the <code>Documents</code> folder).</li>
+            <li>Access to the system file picker and device storage is used solely to load your chosen image and save the output file.</li>
+        </ul>
+
+        <h2>3. Locally Stored Settings</h2>
+        <p>The app stores only basic technical preferences locally on your device (<code>localStorage</code>):</p>
+        <ul>
+            <li>the unlocked status of the optional "No Ads" purchase,</li>
+            <li>selected interface language (PL/EN).</li>
+        </ul>
+        <p>This data stays on your device and can be removed at any time by clearing app storage in your device settings or uninstalling the app.</p>
+
+        <h2>4. Third-Party Services (Ads, Purchases & Technical Libraries)</h2>
+        <p>While the developer does not collect your photos or personal information, the app integrates external technical services:</p>
+        <ul>
+            <li><strong>Google AdMob (Advertising):</strong> displays banner and interstitial ads for users who have not purchased the "No Ads" upgrade. As part of the AdMob SDK, Google and its advertising partners may process device advertising identifiers (such as Android Advertising ID – AAID), IP address (which may be used to estimate approximate location), basic device information, ad impression/interaction events, and diagnostic data. You can manage your ad preferences in your operating system's privacy settings and consent dialogs (where applicable, e.g., in the EEA and UK).</li>
+            <li><strong>Google Play Billing (In-App Purchases):</strong> processes the optional one-time "No Ads" purchase (<code>no_ads</code>) and restores prior purchases linked to your Google Play account. Payment transactions are handled entirely by Google Play—the developer does not receive payment card or billing details, only technical confirmation of entitlement to disable ads.</li>
+            <li><strong>External Interface Libraries (CDN):</strong> certain technical editor scripts (crop interface and HEIC decoding) may be loaded at startup from public content delivery networks (Cloudflare cdnjs / jsDelivr), which involves standard network connection metadata (such as IP address and HTTP headers) needed to deliver those files.</li>
+        </ul>
+        <p>You can review Google's data practices here:<br>
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> |
+            <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google Uses Data in Advertising</a>
+        </p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>PhotoEdytor3000 is not directed to children under the age of 13 (or the applicable minimum age in your jurisdiction, such as 16 in certain EEA countries). The developer does not knowingly collect personal information from children. If you believe a child has provided personal data through third-party services, please contact us.</p>
+
+        <h2>6. Your Rights & Data Deletion</h2>
+        <p>The developer does not maintain user databases or store your photos on external servers. You can delete locally stored preferences by clearing the app's data or uninstalling the app, and remove exported JPG files via your file manager or gallery. For data handled by Google (AdMob / Google Play), you can manage your privacy preferences in your Google Account and device settings.</p>
+
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy periodically as the app evolves or legal requirements change. The current version will be posted on this page with a revised update date.</p>
+
+        <h2>8. Contact</h2>
+        <p>If you have any questions regarding this Privacy Policy or the app, please contact us at:<br>
+        <strong>PaMFun Studio</strong> – <a href="mailto:wargohdenhan@gmail.com">wargohdenhan@gmail.com</a></p>
+    </div>
+
+    <footer>
+        &copy; 2026 PhotoEdytor3000 &bull; PaMFun Studio
+    </footer>
+</div>
+
+<script>
+    function showLang(lang) {
+        document.querySelectorAll('.content-section').forEach(section => {
+            section.classList.remove('active');
+        });
+        document.getElementById(lang).classList.add('active');
+        document.documentElement.lang = lang;
+
+        document.getElementById('btn-pl').classList.toggle('active-btn', lang === 'pl');
+        document.getElementById('btn-en').classList.toggle('active-btn', lang === 'en');
+    }
+</script>
+
+</body>
+</html>
