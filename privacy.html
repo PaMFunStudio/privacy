@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0d111a">
+    <title>Polityka Prywatności – Domowy Budżet (Home Budget)</title>
+    <style>
+        :root {
+            --bg-deep: #0b0f19;
+            --bg-recessed: #0f1524;
+            --primary: #4ecca3;
+            --primary-bright: #7ef2ca;
+            --primary-glow: rgba(78, 204, 163, 0.32);
+            --text-main: #e2e8f0;
+            --text-muted: #94a3b8;
+            --border-subtle: rgba(255, 255, 255, 0.08);
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            color: var(--text-main);
+            background-color: var(--bg-deep);
+            background-image:
+                radial-gradient(ellipse 80% 45% at 50% -10%, rgba(78, 204, 163, 0.14), transparent 65%),
+                linear-gradient(180deg, #131829 0%, #0b0f19 100%);
+            margin: 0;
+            padding: 20px 14px 40px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: linear-gradient(180deg, #182034 0%, #111726 100%);
+            padding: 28px 24px;
+            border-radius: 24px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--border-subtle);
+        }
+
+        .top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 22px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .brand {
+            font-size: 16px;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            background: linear-gradient(95deg, #ffffff 15%, var(--primary-bright) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            background: var(--bg-recessed);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 4px;
+            box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.75);
+        }
+
+        .lang-switch button {
+            background: transparent;
+            color: var(--text-muted);
+            border: 1px solid transparent;
+            padding: 8px 16px;
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 13px;
+            transition: all 0.2s ease;
+        }
+
+        .lang-switch button.active-btn {
+            background: linear-gradient(180deg, #62e3b9 0%, #37ad87 100%);
+            color: #052118;
+            border-color: rgba(185, 255, 232, 0.55);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 4px 14px var(--primary-glow);
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: 0.4px;
+            background: linear-gradient(95deg, #ffffff 15%, var(--primary-bright) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .meta-box {
+            background: var(--bg-recessed);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 12px 16px;
+            margin-bottom: 22px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .meta-box p { margin: 4px 0; }
+
+        h2 {
+            color: var(--primary-bright);
+            border-bottom: 1px solid rgba(78, 204, 163, 0.22);
+            padding-bottom: 6px;
+            margin-top: 26px;
+            margin-bottom: 12px;
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+
+        p, li {
+            font-size: 14.5px;
+            color: #cbd5e1;
+        }
+
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        strong { color: #ffffff; }
+
+        a {
+            color: var(--primary-bright);
+            text-decoration: none;
+            border-bottom: 1px dotted rgba(126, 242, 202, 0.5);
+        }
+
+        a:hover {
+            color: #ffffff;
+            border-bottom-color: #ffffff;
+        }
+
+        code {
+            background: rgba(255, 255, 255, 0.06);
+            padding: 1px 5px;
+            border-radius: 5px;
+            font-size: 13px;
+            color: var(--primary-bright);
+        }
+
+        .content-section { display: none; }
+        .content-section.active { display: block; }
+
+        footer {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 12.5px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top-bar">
+        <div class="brand" id="top-brand">Domowy Budżet</div>
+        <div class="lang-switch" role="group" aria-label="Language selector">
+            <button type="button" id="btn-pl" class="active-btn" onclick="showLang('pl')">Polski 🇵🇱</button>
+            <button type="button" id="btn-en" onclick="showLang('en')">English 🇬🇧</button>
+        </div>
+    </div>
+
+    <!-- POLSKI -->
+    <div id="pl" class="content-section active">
+        <h1>Polityka Prywatności</h1>
+        <div class="meta-box">
+            <p><strong>Aplikacja:</strong> Domowy Budżet (Home Budget)</p>
+            <p><strong>Deweloper:</strong> PaMFun Studio</p>
+            <p><strong>Data ostatniej aktualizacji:</strong> 16.12.2026</p>
+        </div>
+
+        <h2>1. Informacje ogólne</h2>
+        <p>Niniejsza Polityka Prywatności opisuje zasady przetwarzania danych w aplikacji mobilnej <strong>Domowy Budżet (Home Budget)</strong> udostępnianej przez <strong>PaMFun Studio</strong>. Korzystanie z aplikacji nie wymaga zakładania konta, logowania ani podawania danych osobowych, takich jak imię, nazwisko czy adres e-mail.</p>
+
+        <h2>2. Przechowywanie danych finansowych, paragonów i ustawień</h2>
+        <p>Wszystkie wpisy budżetowe i załączniki są przetwarzane i przechowywane <strong>wyłącznie lokalnie na urządzeniu użytkownika</strong> (w pamięci <code>localStorage</code> aplikacji). Deweloper nie posiada serwerów przechowujących Twoje finanse ani dostępu do Twoich zapisów.</p>
+        <ul>
+            <li><strong>Dane budżetowe:</strong> wprowadzone wydatki, wpływy, stałe opłaty i terminy płatności.</li>
+            <li><strong>Galeria paragonów:</strong> zdjęcia paragonów i faktur wybrane przez użytkownika są lokalnie zmniejszane i kompresowane na urządzeniu, a następnie zapisywane w wewnętrznej pamięci aplikacji (do 20 ostatnich paragonów).</li>
+            <li><strong>Ustawienia aplikacji:</strong> wybrany motyw kolorystyczny, język interfejsu (PL/EN), waluta i własne waluty, dzień wypłaty, układ i blokady modułów/kapsułek, stan zwinięcia oraz archiwum miesięcy, a także status opcji „Bez reklam” (<code>no_ads</code>).</li>
+        </ul>
+
+        <h2>3. Kopia zapasowa (Eksport / Import) i uprawnienia</h2>
+        <p>Aplikacja umożliwia ręczne tworzenie i wczytywanie kopii zapasowej (transakcji, stałych wydatków i paragonów) w pliku tekstowym (<code>.txt</code>), co ułatwia przeniesienie danych na nowe urządzenie:</p>
+        <ul>
+            <li><strong>Eksport:</strong> plik kopii jest zapisywany w tymczasowej pamięci podręcznej aplikacji (<code>CACHE</code>) i przekazywany do systemowego okna udostępniania Androida — to użytkownik decyduje, gdzie go zapisze lub komu prześle. W razie ograniczeń systemowych aplikacja może skopiować dane kopii do schowka urządzenia.</li>
+            <li><strong>Import i wybór paragonów:</strong> aplikacja korzysta z systemowego selektora plików/zdjęć wyłącznie w momencie, gdy użytkownik wskaże plik kopii zapasowej lub zdjęcie paragonu.</li>
+        </ul>
+        <p>Aplikacja nie wysyła Twoich wpisów ani paragonów na żadne serwery bez Twojego świadomego użycia funkcji udostępniania kopii zapasowej.</p>
+
+        <h2>4. Usługi podmiotów trzecich (Reklamy i Płatności)</h2>
+        <p>Choć deweloper nie zbiera Twoich danych finansowych ani osobowych, aplikacja integruje usługi zewnętrzne dostarczane przez Google:</p>
+        <ul>
+            <li><strong>Google AdMob (reklamy):</strong> wyświetla banery reklamowe użytkownikom, którzy nie wykupili opcji „Bez reklam”. W ramach działania SDK AdMob firma Google i jej partnerzy reklamowi mogą przetwarzać m.in. identyfikator reklamowy urządzenia (Android Advertising ID – AAID), adres IP (wykorzystywany m.in. do przybliżonej lokalizacji), podstawowe dane techniczne urządzenia oraz informacje o wyświetleniach, interakcjach z reklamami i diagnostyce. Preferencjami reklam możesz zarządzać w ustawieniach prywatności systemu oraz w oknie zgód (dla użytkowników z EOG i Wielkiej Brytanii).</li>
+            <li><strong>Google Play Billing (zakupy w aplikacji):</strong> obsługuje dobrowolny, jednorazowy zakup opcji „Bez reklam” (<code>no_ads</code>) oraz jej przywracanie na tym samym koncie Google Play. Proces płatności jest w całości realizowany przez Google Play — deweloper nie gromadzi ani nie ma dostępu do danych kart płatniczych czy rachunków bankowych, a jedynie odczytuje status uprawnienia do wyłączenia reklam.</li>
+        </ul>
+        <p>Szczegółowe zasady przetwarzania danych przez Google znajdują się pod adresami:<br>
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności Google</a> |
+            <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Jak Google wykorzystuje dane w reklamach</a>
+        </p>
+
+        <h2>5. Prywatność dzieci</h2>
+        <p>Aplikacja Domowy Budżet nie jest skierowana do dzieci poniżej 13. roku życia (lub innego minimalnego wieku wymaganego przez przepisy lokalne, np. 16 lat w wybranych krajach EOG). Deweloper nie gromadzi świadomie danych osobowych dzieci. Jeśli podejrzewasz, że dziecko przekazało dane poprzez usługi podmiotów trzecich, skontaktuj się z nami.</p>
+
+        <h2>6. Twoje prawa i usuwanie danych</h2>
+        <p>Wszystkie dane finansowe, paragony i ustawienia znajdują się pod Twoją wyłączną kontrolą na urządzeniu. Możesz usuwać pojedyncze wpisy i paragony bezpośrednio w aplikacji albo usunąć całość danych naraz, czyszcząc dane aplikacji w ustawieniach telefonu lub odinstalowując ją (przed usunięciem warto wykonać eksport kopii zapasowej). W zakresie danych przetwarzanych przez Google (AdMob / Google Play) możesz zarządzać prywatnością w ustawieniach konta Google i urządzenia.</p>
+
+        <h2>7. Zmiany Polityki Prywatności</h2>
+        <p>Polityka może być okresowo aktualizowana wraz z rozwojem aplikacji lub zmianą przepisów. Aktualna treść jest publikowana na tej stronie z podaną datą ostatniej aktualizacji.</p>
+
+        <h2>8. Kontakt</h2>
+        <p>W sprawach dotyczących prywatności i działania aplikacji prosimy o kontakt:<br>
+        <strong>PaMFun Studio</strong> – <a href="mailto:wargohdenhan@gmail.com">wargohdenhan@gmail.com</a></p>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="en" class="content-section">
+        <h1>Privacy Policy</h1>
+        <div class="meta-box">
+            <p><strong>Application:</strong> Home Budget (Domowy Budżet)</p>
+            <p><strong>Developer:</strong> PaMFun Studio</p>
+            <p><strong>Last updated:</strong> 2026-12-16</p>
+        </div>
+
+        <h2>1. General Information</h2>
+        <p>This Privacy Policy explains how information is handled in the <strong>Home Budget (Domowy Budżet)</strong> mobile application provided by <strong>PaMFun Studio</strong>. Using the app does not require creating an account, signing in, or providing personal details such as your name or email address.</p>
+
+        <h2>2. Local Storage of Financial Data, Receipts & Preferences</h2>
+        <p>All budget entries and attachments are processed and stored <strong>strictly locally on your device</strong> (in the app's <code>localStorage</code>). The developer does not operate servers storing your financial records and has no access to your entries.</p>
+        <ul>
+            <li><strong>Budget data:</strong> recorded expenses, income, fixed bills, and payment due dates.</li>
+            <li><strong>Receipt gallery:</strong> receipt and invoice photos selected by you are resized and compressed locally on your device and saved inside app storage (up to the 20 most recent receipts).</li>
+            <li><strong>App preferences:</strong> selected visual theme, interface language (PL/EN), currency and custom currencies, payday date, module/capsule layout and lock states, collapsed/archived month states, and your "No Ads" status (<code>no_ads</code>).</li>
+        </ul>
+
+        <h2>3. Data Backup (Export / Import) & Permissions</h2>
+        <p>The app includes manual backup export and import (transactions, fixed expenses, and receipts) as a text file (<code>.txt</code>) to help you transfer data between devices:</p>
+        <ul>
+            <li><strong>Export:</strong> the backup file is written to the app's temporary cache directory (<code>CACHE</code>) and passed to Android's native Share dialog, letting you choose where to save or send it. If system file sharing is restricted, the app may copy the backup text to your device clipboard instead.</li>
+            <li><strong>Import & Receipt selection:</strong> the app invokes the system file/photo picker only when you actively choose a backup file or add a receipt image.</li>
+        </ul>
+        <p>Your financial records and receipts are never uploaded to external servers unless you intentionally export and share a backup file yourself.</p>
+
+        <h2>4. Third-Party Services (Advertising & Purchases)</h2>
+        <p>While the developer does not collect your financial records or personal data, the app integrates external services provided by Google:</p>
+        <ul>
+            <li><strong>Google AdMob (Advertising):</strong> displays banner ads for users who have not purchased the "No Ads" option. As part of the AdMob SDK, Google and its advertising partners may process device advertising identifiers (such as Android Advertising ID – AAID), IP address (which may be used to estimate approximate location), basic device information, ad impression/interaction events, and diagnostics. You can manage ad preferences in your operating system's privacy settings and consent dialogs (where applicable, e.g., in the EEA and UK).</li>
+            <li><strong>Google Play Billing (In-App Purchases):</strong> handles the optional one-time "No Ads" purchase (<code>no_ads</code>) and restores purchases associated with your Google Play account. All payment processing is handled by Google Play—the developer does not collect or have access to payment card or banking details, receiving only technical confirmation of entitlement to disable ads.</li>
+        </ul>
+        <p>You can review Google's data practices here:<br>
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> |
+            <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google Uses Data in Advertising</a>
+        </p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>Home Budget is not directed to children under the age of 13 (or the applicable minimum age in your jurisdiction, such as 16 in certain EEA countries). The developer does not knowingly collect personal information from children. If you believe a child has provided personal data through third-party services, please contact us.</p>
+
+        <h2>6. Your Rights & Data Deletion</h2>
+        <p>All budget entries, receipts, and settings remain under your direct control on your device. You can delete individual transactions and receipts inside the app, or erase all local data at once by clearing app storage in your device settings or uninstalling the app (we recommend exporting a backup first). For data handled by Google (AdMob / Google Play), you can manage your privacy preferences via your Google Account and device settings.</p>
+
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy periodically as the app evolves or legal requirements change. The latest version will always be published on this page with the updated revision date.</p>
+
+        <h2>8. Contact</h2>
+        <p>If you have any questions regarding this Privacy Policy or the app, please contact us at:<br>
+        <strong>PaMFun Studio</strong> – <a href="mailto:wargohdenhan@gmail.com">wargohdenhan@gmail.com</a></p>
+    </div>
+
+    <footer>
+        &copy; 2026 Home Budget &bull; PaMFun Studio
+    </footer>
+</div>
+
+<script>
+    function showLang(lang) {
+        document.querySelectorAll('.content-section').forEach(section => {
+            section.classList.remove('active');
+        });
+        document.getElementById(lang).classList.add('active');
+        document.documentElement.lang = lang;
+
+        document.getElementById('btn-pl').classList.toggle('active-btn', lang === 'pl');
+        document.getElementById('btn-en').classList.toggle('active-btn', lang === 'en');
+        document.getElementById('top-brand').textContent = lang === 'pl' ? 'Domowy Budżet' : 'Home Budget';
+        document.title = lang === 'pl'
+            ? 'Polityka Prywatności – Domowy Budżet'
+            : 'Privacy Policy – Home Budget';
+    }
+</script>
+
+</body>
+</html>
