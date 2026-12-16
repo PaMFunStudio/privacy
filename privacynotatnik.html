@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090b10">
+    <title>Privacy Policy – Notatnik</title>
+    <style>
+        :root {
+            --bg-deep: #07090d;
+            --bg-panel: #131823;
+            --bg-recessed: #0a0d13;
+            --accent: #3b82f6;
+            --accent-bright: #93c5fd;
+            --accent-glow: rgba(59, 130, 246, 0.35);
+            --text-main: #e2e8f0;
+            --text-muted: #94a3b8;
+            --border-subtle: rgba(255, 255, 255, 0.08);
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            color: var(--text-main);
+            background-color: var(--bg-deep);
+            background-image:
+                radial-gradient(ellipse 80% 45% at 50% -10%, rgba(59, 130, 246, 0.16), transparent 65%),
+                linear-gradient(180deg, #0c1018 0%, #07090d 100%);
+            margin: 0;
+            padding: 20px 14px 40px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: linear-gradient(180deg, #161b26 0%, #10141d 100%);
+            padding: 28px 24px;
+            border-radius: 24px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--border-subtle);
+        }
+
+        .top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 22px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .brand {
+            font-size: 16px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            background: linear-gradient(95deg, #ffffff 15%, var(--accent-bright) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            background: var(--bg-recessed);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 4px;
+            box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.75);
+        }
+
+        .lang-switch button {
+            background: transparent;
+            color: var(--text-muted);
+            border: 1px solid transparent;
+            padding: 8px 16px;
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 13px;
+            transition: all 0.2s ease;
+        }
+
+        .lang-switch button.active-btn {
+            background: linear-gradient(180deg, #60a5fa 0%, #2563eb 100%);
+            color: #061224;
+            border-color: rgba(191, 219, 254, 0.5);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 4px 14px var(--accent-glow);
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            background: linear-gradient(95deg, #ffffff 15%, var(--accent-bright) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .meta-box {
+            background: var(--bg-recessed);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 12px 16px;
+            margin-bottom: 22px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .meta-box p { margin: 4px 0; }
+
+        .notice-box {
+            background: rgba(59, 130, 246, 0.09);
+            border: 1px solid rgba(147, 197, 253, 0.22);
+            border-left: 4px solid var(--accent);
+            border-radius: 12px;
+            padding: 12px 16px;
+            margin: 16px 0;
+            font-size: 14px;
+            color: #cbd5e1;
+        }
+
+        h2 {
+            color: var(--accent-bright);
+            border-bottom: 1px solid rgba(59, 130, 246, 0.24);
+            padding-bottom: 6px;
+            margin-top: 26px;
+            margin-bottom: 12px;
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+
+        p, li {
+            font-size: 14.5px;
+            color: #cbd5e1;
+        }
+
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        strong { color: #ffffff; }
+
+        code {
+            background: rgba(255, 255, 255, 0.07);
+            padding: 2px 6px;
+            border-radius: 6px;
+            font-size: 13px;
+            color: var(--accent-bright);
+        }
+
+        a {
+            color: var(--accent-bright);
+            text-decoration: none;
+            border-bottom: 1px dotted rgba(147, 197, 253, 0.5);
+        }
+
+        a:hover {
+            color: #ffffff;
+            border-bottom-color: #ffffff;
+        }
+
+        .content-section { display: none; }
+        .content-section.active { display: block; }
+
+        footer {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 12.5px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 16px;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 16px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top-bar">
+        <div class="brand">Notatnik</div>
+        <div class="lang-switch" role="group" aria-label="Language selector">
+            <button type="button" id="btn-pl" class="active-btn" onclick="showLang('pl')">Polski 🇵🇱</button>
+            <button type="button" id="btn-en" onclick="showLang('en')">English 🇬🇧</button>
+        </div>
+    </div>
+
+    <!-- POLSKI -->
+    <div id="pl" class="content-section active">
+        <h1>Polityka Prywatności</h1>
+        <div class="meta-box">
+            <p><strong>Aplikacja:</strong> Notatnik</p>
+            <p><strong>Deweloper:</strong> PaMFun Studio</p>
+            <p><strong>Data ostatniej aktualizacji:</strong> 16.12.2026</p>
+        </div>
+
+        <h2>1. Informacje ogólne</h2>
+        <p>Niniejsza Polityka Prywatności wyjaśnia, jakie dane są przetwarzane podczas korzystania z aplikacji mobilnej <strong>Notatnik</strong> udostępnianej przez <strong>PaMFun Studio</strong>. Aplikacja to lekki edytor notatek i kodu (m.in. <code>.txt</code>, <code>.html</code>, <code>.js</code> i innych plików tekstowych UTF-8). Aplikacja nie wymaga zakładania konta ani podawania danych osobowych, takich jak imię, nazwisko czy adres e-mail.</p>
+
+        <h2>2. Pliki użytkownika i uprawnienia urządzenia</h2>
+        <p>Wszystkie operacje na notatkach i plikach tekstowych — otwieranie, edycja, wyszukiwanie i zamiana, kopiowanie oraz zapisywanie — odbywają się <strong>wyłącznie lokalnie na Twoim urządzeniu</strong>.</p>
+        <ul>
+            <li><strong>Odczyt plików:</strong> Aplikacja otwiera wyłącznie pliki tekstowe (do 5 MB) wskazane bezpośrednio przez Ciebie w systemowym selektorze plików.</li>
+            <li><strong>Zapis plików:</strong> Na urządzeniach mobilnych aplikacja prosi o uprawnienie zapisu w pamięci urządzenia wyłącznie po to, aby zapisać gotowy plik w folderze <strong>Dokumenty (Documents)</strong>.</li>
+            <li><strong>Schowek systemowy:</strong> Dostęp do schowka następuje wyłącznie na wyraźne działanie użytkownika (przycisk „Kopiuj” lub wklejenie tekstu do edytora).</li>
+            <li>Aplikacja nie zbiera danych o lokalizacji GPS, kontaktach ani nie wysyła zawartości Twoich notatek na żadne serwery zewnętrzne.</li>
+        </ul>
+
+        <div class="notice-box">
+            <strong>Prywatność Twoich notatek:</strong> Treść tworzonych i otwieranych plików nigdy nie opuszcza Twojego urządzenia i nie jest przesyłana do chmury ani udostępniana deweloperowi.
+        </div>
+
+        <h2>3. Autozapis i ustawienia zapisywane lokalnie</h2>
+        <p>Aby zapobiec utracie tekstu i zachować wygodę pracy między uruchomieniami, aplikacja przechowuje wyłącznie w lokalnej pamięci urządzenia (<code>localStorage</code>):</p>
+        <ul>
+            <li>roboczą treść aktualnie otwartej notatki (autozapis), nazwę bieżącego pliku oraz informację o niezapisanych zmianach,</li>
+            <li>preferencje edytora: rozmiar czcionki (zoom), tryb pracy (Kod / Notatka), język interfejsu (PL/EN), ustawienie przycisku „Wszystkie” oraz stan zwinięcia menu w trybie poziomym,</li>
+            <li>lokalną informację o zakupieniu opcji usunięcia reklam (<code>isNoAds</code>).</li>
+        </ul>
+        <p>Dane te pozostają wyłącznie na Twoim urządzeniu i możesz je usunąć w dowolnym momencie poprzez przycisk „Wyczyść”, wyczyszczenie danych aplikacji w ustawieniach telefonu lub odinstalowanie aplikacji.</p>
+
+        <h2>4. Reklamy (Google AdMob) i zakupy w aplikacji (Google Play Billing)</h2>
+        <p>Aplikacja nie korzysta z Firebase ani Google Analytics. W celu utrzymania darmowej wersji i obsługi jednorazowego usunięcia reklam <strong>Notatnik</strong> korzysta wyłącznie z poniższych usług zewnętrznych:</p>
+        <ul>
+            <li><strong>Google AdMob:</strong> Wyświetla banery reklamowe oraz reklamy pełnoekranowe (Interstitial, np. przed zapisaniem pliku) w darmowej wersji aplikacji. SDK AdMob firmy Google LLC może gromadzić i przetwarzać dane techniczne z urządzenia, w szczególności identyfikatory reklamowe (np. Android Advertising ID – AAID), adres IP (wykorzystywany m.in. do określenia przybliżonej lokalizacji i zgodności z przepisami) oraz dane o interakcjach z reklamami i diagnostykę.<br>
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności Google</a> |
+                <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Jak Google wykorzystuje dane w reklamach</a>
+            </li>
+            <li><strong>Google Play Billing:</strong> Obsługuje opcjonalny, jednorazowy zakup opcji <strong>„Bez reklam” (No Ads)</strong> trwale wyłączającej wszystkie reklamy w aplikacji. Transakcja realizowana jest w całości przez Google Play — <strong>PaMFun Studio</strong> nie gromadzi ani nie ma dostępu do danych Twojej karty płatniczej.<br>
+                <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice" target="_blank" rel="noopener noreferrer">Informacje o prywatności Google Payments</a>
+            </li>
+        </ul>
+
+        <h2>5. Prywatność dzieci</h2>
+        <p>Aplikacja <strong>Notatnik</strong> nie jest skierowana do dzieci poniżej 13. roku życia (lub innego minimalnego wieku wymaganego przez lokalne przepisy, np. 16 lat w wybranych krajach EOG). <strong>PaMFun Studio</strong> nie gromadzi świadomie żadnych danych osobowych dzieci. Jeśli uważasz, że dziecko przekazało dane za pośrednictwem usług zewnętrznych, skontaktuj się z nami.</p>
+
+        <h2>6. Twoje prawa i usuwanie danych</h2>
+        <p><strong>PaMFun Studio</strong> nie prowadzi serwerowych baz danych użytkowników ani nie przechowuje Twoich plików. Wszelkie lokalne notatki robocze i ustawienia możesz w każdej chwili usunąć w ustawieniach systemu (<em>Wyczyszczenie danych aplikacji</em>) lub poprzez odinstalowanie aplikacji, a zapisane pliki usuniesz w dowolnym menedżerze plików w folderze <strong>Dokumenty</strong>. Preferencje reklamowe możesz zmienić lub zresetować w ustawieniach prywatności Androida (<em>Ustawienia &gt; Google &gt; Reklamy</em>).</p>
+
+        <h2>7. Zmiany Polityki Prywatności</h2>
+        <p>Polityka może być okresowo aktualizowana w przypadku wprowadzenia nowych funkcji lub zmian w przepisach. Aktualna wersja jest zawsze publikowana pod tym adresem wraz ze zmienioną datą aktualizacji.</p>
+
+        <h2>8. Kontakt</h2>
+        <p>W sprawach związanych z prywatnością lub działaniem aplikacji skontaktuj się z nami:<br>
+        <strong>PaMFun Studio</strong> – <a href="mailto:wargohdenhan@gmail.com">wargohdenhan@gmail.com</a></p>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="en" class="content-section">
+        <h1>Privacy Policy</h1>
+        <div class="meta-box">
+            <p><strong>Application:</strong> Notatnik</p>
+            <p><strong>Developer:</strong> PaMFun Studio</p>
+            <p><strong>Last updated:</strong> 2026-12-16</p>
+        </div>
+
+        <h2>1. General Information</h2>
+        <p>This Privacy Policy explains how information is handled when you use the <strong>Notatnik</strong> mobile application provided by <strong>PaMFun Studio</strong>. The app is a lightweight notes and code editor supporting plain text UTF-8 files (such as <code>.txt</code>, <code>.html</code>, <code>.js</code>, and similar formats). It does not require creating an account or providing personal details such as your name or email address.</p>
+
+        <h2>2. User Files &amp; Device Permissions</h2>
+        <p>All operations on your notes and text files—opening, editing, finding and replacing, copying, and saving—take place <strong>strictly locally on your device</strong>.</p>
+        <ul>
+            <li><strong>Reading Files:</strong> The app reads only plain-text files (up to 5 MB) that you explicitly select using the system file picker.</li>
+            <li><strong>Saving Files:</strong> On mobile devices, the app requests storage permission solely to save your files to the <strong>Documents</strong> folder on your device.</li>
+            <li><strong>System Clipboard:</strong> Clipboard access occurs only upon your explicit action (tapping "Copy" or pasting text into the editor).</li>
+            <li>The app does not collect your GPS location or contacts, and never uploads your notes or files to any external servers.</li>
+        </ul>
+
+        <div class="notice-box">
+            <strong>Your Notes Stay Private:</strong> The contents of files you create or open never leave your device and are never uploaded to the cloud or shared with the developer.
+        </div>
+
+        <h2>3. Auto-Save &amp; Locally Stored Settings</h2>
+        <p>To prevent data loss and keep your workspace preferences between sessions, the app stores the following information exclusively in your device's local storage (<code>localStorage</code>):</p>
+        <ul>
+            <li>your current working draft text (auto-save), active file name, and unsaved changes flag,</li>
+            <li>editor preferences: font size (zoom), editor mode (Code / Note), interface language (PL/EN), "Replace All" toggle, and landscape toolbar collapse state,</li>
+            <li>local confirmation of your "No Ads" purchase status (<code>isNoAds</code>).</li>
+        </ul>
+        <p>This data stays on your device and can be removed at any time by using the "Clear" button, clearing the app's storage in system settings, or uninstalling the app.</p>
+
+        <h2>4. Advertising (Google AdMob) &amp; In-App Purchases (Google Play Billing)</h2>
+        <p>The app does not use Firebase or Google Analytics. To support the free version and provide an optional ad-free upgrade, <strong>Notatnik</strong> integrates only the following third-party services:</p>
+        <ul>
+            <li><strong>Google AdMob:</strong> Displays banner ads and interstitial ads (e.g., before saving a file) in the free version of the app. As part of the AdMob SDK provided by Google LLC, Google and its advertising partners may collect and process technical device information, including advertising identifiers (such as Android Advertising ID – AAID), IP address (used to estimate approximate location and ensure compliance), and ad interaction/diagnostic data.<br>
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> |
+                <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google Uses Data in Advertising</a>
+            </li>
+            <li><strong>Google Play Billing:</strong> Processes the optional one-time <strong>"No Ads"</strong> purchase that permanently removes all advertisements in the app. Payments are handled entirely by Google Play—<strong>PaMFun Studio</strong> does not collect or have access to your payment card details.<br>
+                <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice" target="_blank" rel="noopener noreferrer">Google Payments Privacy Notice</a>
+            </li>
+        </ul>
+
+        <h2>5. Children's Privacy</h2>
+        <p><strong>Notatnik</strong> is not directed to children under the age of 13 (or the equivalent minimum age in your jurisdiction, such as 16 in certain EEA countries). <strong>PaMFun Studio</strong> does not knowingly collect personal information from children. If you believe a child has provided personal data through third-party services, please contact us.</p>
+
+        <h2>6. Your Rights &amp; Data Deletion</h2>
+        <p><strong>PaMFun Studio</strong> does not maintain user databases or store your files on external servers. You can delete all locally stored drafts and settings at any time by clearing the app data in your system settings or uninstalling the app, and remove saved files via any file manager in your <strong>Documents</strong> folder. You can manage or reset ad personalization settings anytime in Android privacy settings (<em>Settings &gt; Google &gt; Ads</em>).</p>
+
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect app improvements or legal changes. The updated version will always be published on this page with a revised "Last updated" date.</p>
+
+        <h2>8. Contact</h2>
+        <p>If you have any questions regarding this Privacy Policy or the application, please contact us at:<br>
+        <strong>PaMFun Studio</strong> – <a href="mailto:wargohdenhan@gmail.com">wargohdenhan@gmail.com</a></p>
+    </div>
+
+    <footer>
+        &copy; 2026 Notatnik &bull; PaMFun Studio
+    </footer>
+</div>
+
+<script>
+    function showLang(lang) {
+        document.querySelectorAll('.content-section').forEach(section => {
+            section.classList.remove('active');
+        });
+        document.getElementById(lang).classList.add('active');
+        document.documentElement.lang = lang;
+
+        document.getElementById('btn-pl').classList.toggle('active-btn', lang === 'pl');
+        document.getElementById('btn-en').classList.toggle('active-btn', lang === 'en');
+    }
+</script>
+
+</body>
+</html>
