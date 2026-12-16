@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08090c">
+    <title>Privacy Policy – PaMVideoCut Pro</title>
+    <style>
+        :root {
+            --bg-deep: #07080b;
+            --bg-recessed: #0a0c10;
+            --primary: #e0b354;
+            --primary-bright: #f7d788;
+            --primary-glow: rgba(224, 179, 84, 0.34);
+            --text-main: #e2e8f0;
+            --text-muted: #94a3b8;
+            --border-subtle: rgba(255, 255, 255, 0.08);
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            color: var(--text-main);
+            background-color: var(--bg-deep);
+            background-image:
+                radial-gradient(ellipse 80% 45% at 50% -10%, rgba(224, 179, 84, 0.14), transparent 65%),
+                linear-gradient(180deg, #0d0f15 0%, #07080b 100%);
+            margin: 0;
+            padding: 20px 14px 40px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: linear-gradient(180deg, #161922 0%, #101219 100%);
+            padding: 28px 24px;
+            border-radius: 24px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--border-subtle);
+        }
+
+        .top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 22px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .brand {
+            font-size: 16px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            background: linear-gradient(95deg, #ffffff 10%, var(--primary-bright) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            background: var(--bg-recessed);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 4px;
+            box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.75);
+        }
+
+        .lang-switch button {
+            background: transparent;
+            color: var(--text-muted);
+            border: 1px solid transparent;
+            padding: 8px 16px;
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 13px;
+            transition: all 0.2s ease;
+        }
+
+        .lang-switch button.active-btn {
+            background: linear-gradient(180deg, #f3ce78 0%, #c6912c 100%);
+            color: #140f04;
+            border-color: rgba(255, 244, 214, 0.6);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 4px 14px var(--primary-glow);
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            background: linear-gradient(95deg, #ffffff 15%, var(--primary-bright) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .meta-box {
+            background: var(--bg-recessed);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 12px 16px;
+            margin-bottom: 22px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .meta-box p { margin: 4px 0; }
+
+        h2 {
+            color: var(--primary-bright);
+            border-bottom: 1px solid rgba(224, 179, 84, 0.22);
+            padding-bottom: 6px;
+            margin-top: 26px;
+            margin-bottom: 12px;
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+
+        p, li {
+            font-size: 14.5px;
+            color: #cbd5e1;
+        }
+
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        strong { color: #ffffff; }
+
+        a {
+            color: var(--primary-bright);
+            text-decoration: none;
+            border-bottom: 1px dotted rgba(247, 215, 136, 0.5);
+        }
+
+        a:hover {
+            color: #ffffff;
+            border-bottom-color: #ffffff;
+        }
+
+        code {
+            background: rgba(255, 255, 255, 0.06);
+            padding: 1px 5px;
+            border-radius: 5px;
+            font-size: 13px;
+            color: var(--primary-bright);
+        }
+
+        .content-section { display: none; }
+        .content-section.active { display: block; }
+
+        footer {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 12.5px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top-bar">
+        <div class="brand">PaMVideoCut Pro</div>
+        <div class="lang-switch" role="group" aria-label="Language selector">
+            <button type="button" id="btn-pl" class="active-btn" onclick="showLang('pl')">Polski 🇵🇱</button>
+            <button type="button" id="btn-en" onclick="showLang('en')">English 🇬🇧</button>
+        </div>
+    </div>
+
+    <!-- POLSKI -->
+    <div id="pl" class="content-section active">
+        <h1>Polityka Prywatności</h1>
+        <div class="meta-box">
+            <p><strong>Aplikacja:</strong> PaMVideoCut Pro</p>
+            <p><strong>Deweloper:</strong> PaMFun Studio</p>
+            <p><strong>Data ostatniej aktualizacji:</strong> 16.12.2026</p>
+        </div>
+
+        <h2>1. Informacje ogólne</h2>
+        <p>Niniejsza Polityka Prywatności określa zasady przetwarzania danych w aplikacji mobilnej <strong>PaMVideoCut Pro</strong> udostępnianej przez <strong>PaMFun Studio</strong>. Korzystanie z aplikacji nie wymaga zakładania konta ani podawania danych osobowych, takich jak imię, nazwisko czy adres e-mail.</p>
+
+        <h2>2. Przetwarzanie plików wideo i dostęp do multimediów</h2>
+        <p>Aplikacja uzyskuje dostęp wyłącznie do plików wideo wybranych bezpośrednio przez użytkownika za pomocą systemowego selektora plików. Wszystkie operacje — przycinanie segmentów, łączenie klipów, generowanie podglądu klatek na osi czasu, zmiana prędkości odtwarzania, nakładanie przejść oraz renderowanie do formatu MP4 — odbywają się <strong>wyłącznie lokalnie na urządzeniu użytkownika</strong>.</p>
+        <ul>
+            <li>Twoje pliki wideo nie są przesyłane na serwery dewelopera ani udostępniane podmiotom trzecim.</li>
+            <li>Gotowe, wyrenderowane filmy są zapisywane lokalnie w albumie/folderze <code>PaMVideoCut</code> (lub w głównej galerii urządzenia, jeśli utworzenie albumu nie jest możliwe).</li>
+            <li>Katalog aplikacji (<code>/Media/com.pamfunstudio.pamvideocutpro/PaMVideoCut</code>) może zostać usunięty przez system podczas odinstalowania aplikacji lub wyczyszczenia jej danych — ważne nagrania warto wcześniej przenieść do standardowego folderu Galerii/DCIM.</li>
+        </ul>
+
+        <h2>3. Ustawienia zapisywane lokalnie</h2>
+        <p>Aplikacja przechowuje w lokalnej pamięci urządzenia (<code>localStorage</code>) wyłącznie podstawowe preferencje interfejsu:</p>
+        <ul>
+            <li>informację o wyświetleniu komunikatu powitalnego przy pierwszym uruchomieniu,</li>
+            <li>wybrany język interfejsu (PL/EN).</li>
+        </ul>
+        <p>Dane te nie opuszczają urządzenia i można je usunąć w dowolnym momencie poprzez wyczyszczenie danych aplikacji w ustawieniach systemu lub odinstalowanie aplikacji.</p>
+
+        <h2>4. Reklamy (Google AdMob) i podmioty trzecie</h2>
+        <p>Aplikacja wyświetla banery reklamowe za pośrednictwem usługi <strong>Google AdMob</strong> dostarczanej przez Google LLC. W ramach działania SDK AdMob firma Google oraz jej partnerzy reklamowi mogą gromadzić i przetwarzać dane techniczne z urządzenia, w szczególności:</p>
+        <ul>
+            <li>identyfikatory reklamowe urządzenia (np. Android Advertising ID – AAID lub IDFA na iOS),</li>
+            <li>adres IP (wykorzystywany m.in. do określenia przybliżonej lokalizacji w celu dopasowania reklam i zgodności z przepisami),</li>
+            <li>podstawowe dane o urządzeniu, wyświetleniach i interakcjach z reklamami oraz dane diagnostyczne i przeciwdziałające nadużyciom.</li>
+        </ul>
+        <p>Tam, gdzie wymagają tego przepisy lub zasady platformy (m.in. App Tracking Transparency na iOS oraz mechanizmy zgód w Europejskim Obszarze Gospodarczym i Wielkiej Brytanii), aplikacja może wyświetlić prośbę o wybór preferencji dotyczących śledzenia i personalizacji reklam. Ustawienia reklam można w każdej chwili zmienić lub zresetować w opcjach prywatności systemu operacyjnego.</p>
+        <p>Szczegółowe zasady przetwarzania danych przez Google są dostępne pod adresami:<br>
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności Google</a> |
+            <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Jak Google wykorzystuje dane w reklamach</a>
+        </p>
+
+        <h2>5. Prywatność dzieci</h2>
+        <p>Aplikacja PaMVideoCut Pro nie jest skierowana do dzieci poniżej 13. roku życia (lub innego minimalnego wieku wymaganego przez przepisy lokalne, np. 16 lat w wybranych krajach UE). Deweloper nie gromadzi świadomie danych osobowych dzieci. Jeśli uważasz, że dziecko przekazało dane za pośrednictwem usług zewnętrznych, skontaktuj się z nami.</p>
+
+        <h2>6. Twoje prawa i usuwanie danych</h2>
+        <p>Deweloper nie prowadzi zewnętrznych baz danych użytkowników ani nie przechowuje Twoich filmów na serwerach. Lokalne ustawienia usuniesz, czyszcząc dane aplikacji lub ją odinstalowując, a wyrenderowane pliki MP4 możesz usunąć w dowolnym menedżerze plików lub galerii. W zakresie danych przetwarzanych przez Google AdMob możesz zarządzać zgodami w ustawieniach konta Google oraz ustawieniach prywatności urządzenia.</p>
+
+        <h2>7. Zmiany Polityki Prywatności</h2>
+        <p>Polityka może być okresowo aktualizowana w związku z rozwojem aplikacji lub zmianami przepisów. Aktualna wersja jest publikowana na tej stronie wraz z nową datą aktualizacji.</p>
+
+        <h2>8. Kontakt</h2>
+        <p>W sprawach dotyczących prywatności prosimy o kontakt:<br>
+        <strong>PaMFun Studio</strong> – <a href="mailto:wargohdenhan@gmail.com">wargohdenhan@gmail.com</a></p>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="en" class="content-section">
+        <h1>Privacy Policy</h1>
+        <div class="meta-box">
+            <p><strong>Application:</strong> PaMVideoCut Pro</p>
+            <p><strong>Developer:</strong> PaMFun Studio</p>
+            <p><strong>Last updated:</strong> 2026-12-16</p>
+        </div>
+
+        <h2>1. General Information</h2>
+        <p>This Privacy Policy explains how information is handled when you use the <strong>PaMVideoCut Pro</strong> mobile application provided by <strong>PaMFun Studio</strong>. The app does not require creating an account or providing personal details such as your name or email address.</p>
+
+        <h2>2. Local Video Processing & Media Access</h2>
+        <p>The app accesses only the video files explicitly selected by you through your device's system file picker. All editing operations—trimming segments, merging clips, generating local timeline thumbnails, adjusting playback speed, applying transitions, and rendering MP4 exports—are performed <strong>strictly locally on your device</strong>.</p>
+        <ul>
+            <li>Your video files are not uploaded to developer servers or shared with third parties.</li>
+            <li>Rendered MP4 videos are saved locally to the <code>PaMVideoCut</code> album/folder (or your device's main gallery if album creation is unavailable).</li>
+            <li>The app-linked directory (<code>/Media/com.pamfunstudio.pamvideocutpro/PaMVideoCut</code>) may be removed by the operating system when uninstalling the app or clearing app data—we recommend copying important videos to your Gallery/DCIM folder.</li>
+        </ul>
+
+        <h2>3. Locally Stored Settings</h2>
+        <p>The app stores only basic interface preferences locally on your device (<code>localStorage</code>):</p>
+        <ul>
+            <li>whether the first-run welcome notice has been dismissed,</li>
+            <li>selected interface language (PL/EN).</li>
+        </ul>
+        <p>These preferences stay on your device and can be deleted at any time by clearing the app's storage in your system settings or uninstalling the app.</p>
+
+        <h2>4. Advertising (Google AdMob) & Third-Party Services</h2>
+        <p>The app displays banner advertisements via <strong>Google AdMob</strong>, provided by Google LLC. As part of the AdMob SDK functionality, Google and its advertising partners may collect and process technical information from your device, such as:</p>
+        <ul>
+            <li>device advertising identifiers (e.g., Android Advertising ID – AAID, or IDFA on iOS),</li>
+            <li>IP address (which may be used to estimate approximate location for ad delivery and regulatory compliance),</li>
+            <li>basic device information, ad impression/interaction events, and diagnostic or fraud-prevention data.</li>
+        </ul>
+        <p>Where required by platform rules or local law (such as App Tracking Transparency on iOS, or consent dialogs in the EEA and UK), you may be asked to choose your tracking and ad personalization preferences. You can change or reset ad settings at any time in your operating system's privacy settings.</p>
+        <p>You can review Google's data practices here:<br>
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> |
+            <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google Uses Data in Advertising</a>
+        </p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>PaMVideoCut Pro is not directed to children under the age of 13 (or the applicable minimum age in your jurisdiction, such as 16 in certain EEA countries). The developer does not knowingly collect personal information from children. If you believe a child has provided personal data through third-party services, please contact us.</p>
+
+        <h2>6. Your Rights & Data Deletion</h2>
+        <p>The developer does not operate external user databases or store your videos on servers. You can delete locally stored preferences by clearing the app's data or uninstalling the app, and remove exported MP4 files through your gallery or file manager. For data processed by Google AdMob, you can manage your choices in your Google Account and device privacy settings.</p>
+
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy periodically to reflect app updates or legal requirements. The current version will be posted on this page with an updated revision date.</p>
+
+        <h2>8. Contact</h2>
+        <p>If you have any questions regarding this Privacy Policy, please contact us at:<br>
+        <strong>PaMFun Studio</strong> – <a href="mailto:wargohdenhan@gmail.com">wargohdenhan@gmail.com</a></p>
+    </div>
+
+    <footer>
+        &copy; 2026 PaMVideoCut Pro &bull; PaMFun Studio
+    </footer>
+</div>
+
+<script>
+    function showLang(lang) {
+        document.querySelectorAll('.content-section').forEach(section => {
+            section.classList.remove('active');
+        });
+        document.getElementById(lang).classList.add('active');
+        document.documentElement.lang = lang;
+
+        document.getElementById('btn-pl').classList.toggle('active-btn', lang === 'pl');
+        document.getElementById('btn-en').classList.toggle('active-btn', lang === 'en');
+    }
+</script>
+
+</body>
+</html>
