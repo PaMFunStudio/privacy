@@ -182,18 +182,19 @@
         <div class="meta-box">
             <p><strong>Aplikacja:</strong> PaMVideoCut Pro</p>
             <p><strong>Deweloper:</strong> PaMFun Studio</p>
-            <p><strong>Data ostatniej aktualizacji:</strong> 16.12.2026</p>
+            <p><strong>Data ostatniej aktualizacji:</strong> 17.12.2026</p>
         </div>
 
         <h2>1. Informacje ogólne</h2>
         <p>Niniejsza Polityka Prywatności określa zasady przetwarzania danych w aplikacji mobilnej <strong>PaMVideoCut Pro</strong> udostępnianej przez <strong>PaMFun Studio</strong>. Korzystanie z aplikacji nie wymaga zakładania konta ani podawania danych osobowych, takich jak imię, nazwisko czy adres e-mail.</p>
 
         <h2>2. Przetwarzanie plików wideo i dostęp do multimediów</h2>
-        <p>Aplikacja uzyskuje dostęp wyłącznie do plików wideo wybranych bezpośrednio przez użytkownika za pomocą systemowego selektora plików. Wszystkie operacje — przycinanie segmentów, łączenie klipów, generowanie podglądu klatek na osi czasu, zmiana prędkości odtwarzania, nakładanie przejść oraz renderowanie do formatu MP4 — odbywają się <strong>wyłącznie lokalnie na urządzeniu użytkownika</strong>.</p>
+        <p>Aplikacja uzyskuje dostęp wyłącznie do plików wideo wybranych bezpośrednio przez użytkownika za pomocą systemowego selektora plików. Wszystkie operacje — przycinanie segmentów, łączenie klipów, generowanie podglądu klatek na osi czasu, zmiana prędkości odtwarzania, nakładanie przejść, kompresja wideo, opcjonalne usuwanie ścieżki audio oraz eksport do formatu MP4 — odbywają się <strong>wyłącznie lokalnie na urządzeniu użytkownika</strong>.</p>
         <ul>
             <li>Twoje pliki wideo nie są przesyłane na serwery dewelopera ani udostępniane podmiotom trzecim.</li>
-            <li>Gotowe, wyrenderowane filmy są zapisywane lokalnie w albumie/folderze <code>PaMVideoCut</code> (lub w głównej galerii urządzenia, jeśli utworzenie albumu nie jest możliwe).</li>
-            <li>Katalog aplikacji (<code>/Media/com.pamfunstudio.pamvideocutpro/PaMVideoCut</code>) może zostać usunięty przez system podczas odinstalowania aplikacji lub wyczyszczenia jej danych — ważne nagrania warto wcześniej przenieść do standardowego folderu Galerii/DCIM.</li>
+            <li>Gotowe filmy (zarówno z modułu Montażu, jak i Kompresora) są zapisywane w publicznym folderze urządzenia <code>Movies/PaMVideoCut</code> (za pośrednictwem systemowego mechanizmu Android MediaStore) i są od razu widoczne w Galerii.</li>
+            <li>Pliki zapisane w <code>Movies/PaMVideoCut</code> znajdują się w publicznej pamięci urządzenia i <strong>nie są usuwane</strong> podczas odinstalowania aplikacji ani czyszczenia jej danych.</li>
+            <li>W trakcie przetwarzania i kompresji aplikacja tworzy lokalne pliki tymczasowe w swojej pamięci podręcznej (cache), które są automatycznie usuwane po zakończeniu operacji lub przy wyborze nowego pliku.</li>
         </ul>
 
         <h2>3. Ustawienia zapisywane lokalnie</h2>
@@ -220,9 +221,9 @@
         <h2>5. Prywatność dzieci</h2>
         <p>Aplikacja PaMVideoCut Pro nie jest skierowana do dzieci poniżej 13. roku życia (lub innego minimalnego wieku wymaganego przez przepisy lokalne, np. 16 lat w wybranych krajach UE). Deweloper nie gromadzi świadomie danych osobowych dzieci. Jeśli uważasz, że dziecko przekazało dane za pośrednictwem usług zewnętrznych, skontaktuj się z nami.</p>
 
-        <h2>6. Twoje prawa i usuwanie danych</h2>
-        <p>Deweloper nie prowadzi zewnętrznych baz danych użytkowników ani nie przechowuje Twoich filmów na serwerach. Lokalne ustawienia usuniesz, czyszcząc dane aplikacji lub ją odinstalowując, a wyrenderowane pliki MP4 możesz usunąć w dowolnym menedżerze plików lub galerii. W zakresie danych przetwarzanych przez Google AdMob możesz zarządzać zgodami w ustawieniach konta Google oraz ustawieniach prywatności urządzenia.</p>
-
+       <h2>6. Twoje prawa i usuwanie danych</h2>
+        <p>Deweloper nie prowadzi zewnętrznych baz danych użytkowników ani nie przechowuje Twoich filmów na serwerach. Lokalne ustawienia i pamięć podręczną usuniesz, czyszcząc dane aplikacji lub ją odinstalowując, a zapisane (wyrenderowane oraz skompresowane) pliki MP4 możesz w każdej chwili usunąć bezpośrednio w Galerii lub menedżerze plików (folder <code>Movies/PaMVideoCut</code>). W zakresie danych przetwarzanych przez Google AdMob możesz zarządzać zgodami w ustawieniach konta Google oraz ustawieniach prywatności urządzenia.</p>
+       
         <h2>7. Zmiany Polityki Prywatności</h2>
         <p>Polityka może być okresowo aktualizowana w związku z rozwojem aplikacji lub zmianami przepisów. Aktualna wersja jest publikowana na tej stronie wraz z nową datą aktualizacji.</p>
 
@@ -237,18 +238,19 @@
         <div class="meta-box">
             <p><strong>Application:</strong> PaMVideoCut Pro</p>
             <p><strong>Developer:</strong> PaMFun Studio</p>
-            <p><strong>Last updated:</strong> 2026-12-16</p>
+            <p><strong>Last updated:</strong> 2026-12-17</p>
         </div>
 
         <h2>1. General Information</h2>
         <p>This Privacy Policy explains how information is handled when you use the <strong>PaMVideoCut Pro</strong> mobile application provided by <strong>PaMFun Studio</strong>. The app does not require creating an account or providing personal details such as your name or email address.</p>
 
-        <h2>2. Local Video Processing & Media Access</h2>
-        <p>The app accesses only the video files explicitly selected by you through your device's system file picker. All editing operations—trimming segments, merging clips, generating local timeline thumbnails, adjusting playback speed, applying transitions, and rendering MP4 exports—are performed <strong>strictly locally on your device</strong>.</p>
+       <h2>2. Local Video Processing & Media Access</h2>
+        <p>The app accesses only the video files explicitly selected by you through your device's system file picker. All operations—trimming segments, merging clips, generating local timeline thumbnails, adjusting playback speed, applying transitions, compressing videos, optionally removing audio tracks, and exporting MP4 files—are performed <strong>strictly locally on your device</strong>.</p>
         <ul>
             <li>Your video files are not uploaded to developer servers or shared with third parties.</li>
-            <li>Rendered MP4 videos are saved locally to the <code>PaMVideoCut</code> album/folder (or your device's main gallery if album creation is unavailable).</li>
-            <li>The app-linked directory (<code>/Media/com.pamfunstudio.pamvideocutpro/PaMVideoCut</code>) may be removed by the operating system when uninstalling the app or clearing app data—we recommend copying important videos to your Gallery/DCIM folder.</li>
+            <li>Output videos (from both the Studio Cut editor and the Compressor) are saved to your device's public <code>Movies/PaMVideoCut</code> folder via Android MediaStore and appear immediately in your Gallery.</li>
+            <li>Files stored in <code>Movies/PaMVideoCut</code> remain in public storage and are <strong>not deleted</strong> when you uninstall the app or clear its data.</li>
+            <li>During rendering and compression, the app creates temporary working files in its local cache directory, which are automatically cleaned up after processing or when selecting a new video.</li>
         </ul>
 
         <h2>3. Locally Stored Settings</h2>
@@ -275,9 +277,8 @@
         <h2>5. Children's Privacy</h2>
         <p>PaMVideoCut Pro is not directed to children under the age of 13 (or the applicable minimum age in your jurisdiction, such as 16 in certain EEA countries). The developer does not knowingly collect personal information from children. If you believe a child has provided personal data through third-party services, please contact us.</p>
 
-        <h2>6. Your Rights & Data Deletion</h2>
-        <p>The developer does not operate external user databases or store your videos on servers. You can delete locally stored preferences by clearing the app's data or uninstalling the app, and remove exported MP4 files through your gallery or file manager. For data processed by Google AdMob, you can manage your choices in your Google Account and device privacy settings.</p>
-
+       <h2>6. Your Rights & Data Deletion</h2>
+        <p>The developer does not operate external user databases or store your videos on servers. You can delete locally stored preferences and temporary cache by clearing the app's data or uninstalling the app, and remove exported or compressed MP4 files at any time through your gallery or file manager (<code>Movies/PaMVideoCut</code>). For data processed by Google AdMob, you can manage your choices in your Google Account and device privacy settings.</p>
         <h2>7. Changes to This Privacy Policy</h2>
         <p>We may update this Privacy Policy periodically to reflect app updates or legal requirements. The current version will be posted on this page with an updated revision date.</p>
 
